@@ -301,6 +301,21 @@ function getCategoryIconSvg(category) {
     return paths[category] || paths.other;
 }
 
+function getIndustryIconSvg(industry) {
+    const icons = {
+        '智能制造': '<path d="M3 21V11l5 3V11l5 3V8l5 2v11H3zM7 21v-3m4 3v-3m4 3v-3"/>',
+        '能源电力': '<path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/>',
+        '轨道交通': '<path d="M8 3h8a2 2 0 012 2v9a2 2 0 01-2 2H8a2 2 0 01-2-2V5a2 2 0 012-2zM6.5 17l-2 4M17.5 17l2 4M8 8h8"/>',
+        '汽车出行': '<path d="M3 7h11v9H3zM14 10h3.5L21 13.5V16h-7zM7 18a1.5 1.5 0 100-.01M17 18a1.5 1.5 0 100-.01"/>',
+        '钢铁化工': '<path d="M10 3v6l-4 8a2 2 0 002 3h8a2 2 0 002-3l-4-8V3M7.5 15h9"/>',
+        '航天军工': '<path d="M12 2c3 2.5 5 6 5 10l-1 5h-8l-1-5c0-4 2-7.5 5-10zM9 17l-2 4M15 17l2 4"/>',
+        '建筑工程': '<path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-5h6v5"/>',
+        '国企数字化': '<path d="M3 21h18M4 21V10l8-5 8 5v11M8 21v-6M12 21v-6M16 21v-6"/>',
+        '物流供应链': '<path d="M3 7l9-4 9 4v10l-9 4-9-4V7zM3 7l9 4 9-4M12 11v10"/>'
+    };
+    return icons[industry] || '<path d="M3 21h18M5 21V8l7-5 7 5v13"/>';
+}
+
 const AVATAR_PHOTOS = [
     'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces',
     'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=faces',
@@ -371,6 +386,7 @@ function renderTaskCard(task) {
                 </div>
             </div>
             <div class="task-card__tags">
+                ${task.industry ? `<span class="task-card__industry"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${getIndustryIconSvg(task.industry)}</svg>${task.industry}</span>` : ''}
                 <span class="task-card__tag task-card__tag--primary">${categoryInfo?.label || task.category}</span>
                 ${task.stacks.slice(0, 3).map(stack =>
                     `<span class="task-card__tag">${stack}</span>`

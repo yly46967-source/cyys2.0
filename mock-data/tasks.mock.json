@@ -1,992 +1,5402 @@
 [
   {
     "id": "task-001",
-    "title": "企业官网开发",
-    "clientName": "云启科技",
-    "summary": "搭建响应式企业官网，含产品展示、案例库、新闻资讯与线索表单，SEO 友好，首屏秒开。",
+    "title": "集团数字化门户与统一办公平台",
+    "clientName": "中重机械集团",
+    "summary": "集团数字化门户与统一办公平台，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
     "category": "web",
-    "stacks": ["react", "typescript", "nextjs"],
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
     "deliveryMode": "milestone",
     "budgetMin": 8000,
-    "budgetMax": 15000,
-    "durationDays": 18,
-    "deadline": "2026-08-30",
-    "status": "recruiting",
-    "updatedAt": "2026-06-20T10:00:00+08:00",
-    "description": "重建公司官网，清晰呈现核心产品与解决方案，含产品详情、客户案例、新闻资讯、关于我们及线索表单。视觉简洁专业、富有科技感，在移动端体验、加载性能与 SEO 结构化数据上达到行业一线水准。",
+    "budgetMax": 16000,
+    "durationDays": 14,
+    "deadline": "2026-12-01",
+    "status": "in-progress",
+    "updatedAt": "2026-01-01T10:00:00+08:00",
+    "description": "中重机械集团（智能制造领域）需要一套集团数字化门户与统一办公平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "响应式设计，覆盖桌面 / 平板 / 移动端",
-      "结构化数据与站点地图，SEO 评分 > 90",
-      "首屏 LCP < 2 秒，图片懒加载 + CDN",
-      "集成埋点统计与表单邮件通知",
-      "配套轻量 CMS 便于运营自助更新",
-      "无障碍（a11y）基础适配"
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
     ],
     "deliverables": [
-      "前端源码（React + Next.js + TypeScript）",
-      "Figma 设计稿与组件规范",
-      "SEO 与性能优化报告",
-      "部署文档与运维手册",
-      "1 个月免费技术支持"
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
     ],
-    "publishedAt": "2026-06-10T08:00:00+08:00",
-    "publisher": { "id": "pub-001", "name": "云启科技", "avatar": "https://i.pravatar.cc/120?img=12", "verified": true, "rating": 4.8, "reviewCount": 12, "publishedCount": 5, "completionRate": 92 }
+    "publishedAt": "2026-01-06T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-001",
+      "name": "中重机械集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.3,
+      "reviewCount": 4,
+      "publishedCount": 1,
+      "completionRate": 82
+    }
   },
   {
     "id": "task-002",
-    "title": "电商小程序商城",
-    "clientName": "简素时尚",
-    "summary": "微信小程序商城，支持商品浏览、购物车、订单、微信支付与物流跟踪，对接库存系统。",
+    "title": "设备巡检与点检 App",
+    "clientName": "华东重型装备",
+    "summary": "设备巡检与点检 App，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
     "category": "mobile",
-    "stacks": ["react", "typescript", "nodejs"],
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "智能制造",
     "deliveryMode": "milestone",
-    "budgetMin": 18000,
-    "budgetMax": 30000,
-    "durationDays": 35,
-    "deadline": "2026-09-15",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 18,
+    "deadline": "2026-01-02",
     "status": "recruiting",
-    "updatedAt": "2026-06-19T09:30:00+08:00",
-    "description": "功能完善的微信小程序商城，覆盖商品分类、搜索、购物车、下单支付、订单跟踪等完整链路。与自有库存系统打通实现库存实时同步，接入微信支付与主流物流接口，配套会员积分与优惠券营销能力。",
+    "updatedAt": "2026-02-02T10:00:00+08:00",
+    "description": "为华东重型装备一线作业人员打造设备巡检与点检 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "商品分类、搜索、筛选与详情页",
-      "购物车批量操作与优惠计算",
-      "微信支付集成与对账",
-      "物流查询接口对接",
-      "订单管理与状态追踪",
-      "会员积分与优惠券系统"
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
     ],
     "deliverables": [
-      "小程序前端源码",
-      "后端 API 服务（Node.js）",
-      "商品与订单管理后台",
-      "技术文档与部署说明",
-      "3 个月免费维护"
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
     ],
-    "publishedAt": "2026-06-08T10:30:00+08:00",
-    "publisher": { "id": "pub-002", "name": "简素时尚", "avatar": "https://i.pravatar.cc/120?img=5", "verified": true, "rating": 4.9, "reviewCount": 23, "publishedCount": 8, "completionRate": 95 }
+    "publishedAt": "2026-02-07T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-002",
+      "name": "华东重型装备",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 5,
+      "publishedCount": 2,
+      "completionRate": 83
+    }
   },
   {
     "id": "task-003",
-    "title": "AI 图像识别 API",
-    "clientName": "瑞康医疗科技",
-    "summary": "基于深度学习的医疗影像识别 API，处理 DICOM 格式，支持多病种检测，高精度低延迟。",
+    "title": "产品表面缺陷视觉检测",
+    "clientName": "中车轨道交通",
+    "summary": "产品表面缺陷视觉检测，面向轨道交通场景，满足集团一体化数字运营与安全合规要求。",
     "category": "ai",
-    "stacks": ["python", "fastapi", "other"],
+    "stacks": [
+      "python",
+      "fastapi",
+      "react"
+    ],
+    "industry": "轨道交通",
     "deliveryMode": "hybrid",
-    "budgetMin": 30000,
-    "budgetMax": 50000,
-    "durationDays": 45,
-    "deadline": "2026-10-01",
-    "status": "in-progress",
-    "updatedAt": "2026-06-18T15:20:00+08:00",
-    "description": "开发医疗影像识别 API，能够解析 DICOM 影像并检测多种病灶，将集成到医院信息系统中辅助医生诊断。要求高精度、低延迟，并提供完整可对接的 API 文档与隐私合规方案。",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 22,
+    "deadline": "2026-02-03",
+    "status": "recruiting",
+    "updatedAt": "2026-03-03T10:00:00+08:00",
+    "description": "中车轨道交通希望引入 AI 能力建设产品表面缺陷视觉检测，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "支持 DICOM 格式影像解析",
-      "病灶检测准确率 > 95%",
-      "单次分析响应 < 3 秒",
-      "支持批量分析与优先级队列",
-      "完整 OpenAPI 文档",
-      "符合医疗数据隐私规范"
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
     ],
     "deliverables": [
-      "深度学习模型与权重",
-      "FastAPI 服务代码",
-      "Swagger / OpenAPI 文档",
-      "模型评估报告",
-      "部署与运维指南"
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
     ],
-    "publishedAt": "2026-05-20T09:00:00+08:00",
-    "publisher": { "id": "pub-003", "name": "瑞康医疗科技", "avatar": "https://i.pravatar.cc/120?img=33", "verified": true, "rating": 4.7, "reviewCount": 9, "publishedCount": 3, "completionRate": 88 }
+    "publishedAt": "2026-03-08T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-003",
+      "name": "中车轨道交通",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 6,
+      "publishedCount": 3,
+      "completionRate": 84
+    }
   },
   {
     "id": "task-004",
-    "title": "SaaS 后台管理系统",
-    "clientName": "数链云",
-    "summary": "通用 SaaS 管理后台，含权限、组织、计费、审计日志与可视化数据看板。",
-    "category": "web",
-    "stacks": ["vue", "typescript", "nestjs"],
-    "deliveryMode": "milestone",
-    "budgetMin": 25000,
-    "budgetMax": 45000,
-    "durationDays": 40,
-    "deadline": "2026-09-30",
+    "title": "集团统一设计系统建设",
+    "clientName": "国电投某省公司",
+    "summary": "集团统一设计系统建设，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 26,
+    "deadline": "2026-03-04",
     "status": "recruiting",
-    "updatedAt": "2026-06-17T11:00:00+08:00",
-    "description": "为我们的 SaaS 产品构建一套可复用的管理后台，支撑多租户、RBAC 权限、组织架构、订阅计费与操作审计。前端采用 Vue3 + TypeScript，后端 NestJS，需提供可配置的数据看板与开放 API。",
+    "updatedAt": "2026-04-04T10:00:00+08:00",
+    "description": "国电投某省公司多条业务线视觉与体验不统一，需要建设集团统一设计系统建设，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "多租户与 RBAC 细粒度权限",
-      "组织架构与角色管理",
-      "订阅计费与账单导出",
-      "操作审计日志与留痕",
-      "可配置数据看板",
-      "开放 REST API 与 Webhook"
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
     ],
     "deliverables": [
-      "前端后台源码（Vue3 + TS）",
-      "后端服务（NestJS）",
-      "数据库设计与迁移脚本",
-      "接口文档与 SDK 示例",
-      "压力测试报告"
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
     ],
-    "publishedAt": "2026-06-05T14:00:00+08:00",
-    "publisher": { "id": "pub-004", "name": "数链云", "avatar": "https://i.pravatar.cc/120?img=14", "verified": true, "rating": 4.6, "reviewCount": 15, "publishedCount": 6, "completionRate": 90 }
+    "publishedAt": "2026-04-09T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-004",
+      "name": "国电投某省公司",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 7,
+      "publishedCount": 4,
+      "completionRate": 85
+    }
   },
   {
     "id": "task-005",
-    "title": "健身打卡 App",
-    "clientName": "动律运动",
-    "summary": "iOS 健身打卡应用，含训练计划、运动记录、社群打卡与排行榜，原生体验流畅。",
-    "category": "mobile",
-    "stacks": ["swift", "other", "other"],
+    "title": "工业互联网平台搭建",
+    "clientName": "中石化炼化分公司",
+    "summary": "工业互联网平台搭建，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nestjs",
+      "other"
+    ],
+    "industry": "钢铁化工",
     "deliveryMode": "milestone",
-    "budgetMin": 20000,
-    "budgetMax": 35000,
+    "budgetMin": 24000,
+    "budgetMax": 48000,
     "durationDays": 30,
-    "deadline": "2026-09-10",
+    "deadline": "2026-04-05",
     "status": "recruiting",
-    "updatedAt": "2026-06-16T16:40:00+08:00",
-    "description": "打造一款原生 iOS 健身打卡 App，提供个性化训练计划、运动数据记录、打卡日历、好友社群与排行榜激励。强调流畅的动效与原生交互体验，并接入 HealthKit 同步数据。",
+    "updatedAt": "2026-05-05T10:00:00+08:00",
+    "description": "中石化炼化分公司需要完成工业互联网平台搭建，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "个性化训练计划生成",
-      "运动记录与数据可视化",
-      "打卡日历与连续打卡奖励",
-      "好友社群与排行榜",
-      "HealthKit 数据同步",
-      "本地推送提醒"
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
     ],
     "deliverables": [
-      "iOS 原生源码（Swift）",
-      "UI 设计稿与动效规范",
-      "后端 API（账号与社交）",
-      "上架素材与描述",
-      "2 个月免费维护"
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
     ],
-    "publishedAt": "2026-06-03T09:20:00+08:00",
-    "publisher": { "id": "pub-005", "name": "动律运动", "avatar": "https://i.pravatar.cc/120?img=15", "verified": false, "rating": 4.5, "reviewCount": 6, "publishedCount": 2, "completionRate": 85 }
+    "publishedAt": "2026-05-10T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-005",
+      "name": "中石化炼化分公司",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 8,
+      "publishedCount": 5,
+      "completionRate": 86
+    }
   },
   {
     "id": "task-006",
-    "title": "企业设计系统建设",
-    "clientName": "蔚蓝出行",
-    "summary": "从 0 到 1 搭建企业级设计系统，含设计令牌、基础组件库与 Figma 同步规范。",
-    "category": "design-system",
-    "stacks": ["react", "typescript", "other"],
+    "title": "智能制造执行系统(MES)门户",
+    "clientName": "航天科工某研究院",
+    "summary": "智能制造执行系统(MES)门户，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
     "deliveryMode": "milestone",
-    "budgetMin": 22000,
-    "budgetMax": 38000,
-    "durationDays": 36,
-    "deadline": "2026-09-25",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 34,
+    "deadline": "2026-12-06",
     "status": "recruiting",
-    "updatedAt": "2026-06-15T13:10:00+08:00",
-    "description": "统一多条业务线的视觉与交互语言，建立企业级设计系统：包含设计令牌（颜色/间距/字号/阴影）、基础组件库（按钮、表单、表格、弹窗等）以及 Figma 与代码的双向同步规范，并产出使用文档与贡献指南。",
+    "updatedAt": "2026-06-06T10:00:00+08:00",
+    "description": "航天科工某研究院（航天军工领域）需要一套智能制造执行系统(MES)门户，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "设计令牌体系（Token）",
-      "30+ 基础组件及交互态",
-      "深浅色主题适配",
-      "Figma 组件库与同步规范",
-      "Storybook 文档站",
-      "无障碍与键盘可达"
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
     ],
     "deliverables": [
-      "组件库源码（React + TS）",
-      "Figma 设计系统文件",
-      "Storybook 文档站",
-      "设计令牌 JSON",
-      "使用与贡献指南"
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
     ],
-    "publishedAt": "2026-06-01T10:00:00+08:00",
-    "publisher": { "id": "pub-006", "name": "蔚蓝出行", "avatar": "https://i.pravatar.cc/120?img=53", "verified": true, "rating": 4.9, "reviewCount": 18, "publishedCount": 7, "completionRate": 96 }
+    "publishedAt": "2026-06-11T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-006",
+      "name": "航天科工某研究院",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 9,
+      "publishedCount": 6,
+      "completionRate": 87
+    }
   },
   {
     "id": "task-007",
-    "title": "DevOps CI/CD 流水线",
-    "clientName": "极算科技",
-    "summary": "搭建容器化 CI/CD 流水线，含自动化构建、测试、灰度发布与监控告警。",
-    "category": "other",
-    "stacks": ["go", "nodejs", "other"],
-    "deliveryMode": "hourly",
-    "budgetMin": 15000,
-    "budgetMax": 28000,
-    "durationDays": 20,
-    "deadline": "2026-08-20",
+    "title": "现场作业与工单移动端",
+    "clientName": "中建数字科技公司",
+    "summary": "现场作业与工单移动端，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 38,
+    "deadline": "2026-01-07",
     "status": "recruiting",
-    "updatedAt": "2026-06-14T17:30:00+08:00",
-    "description": "为研发团队搭建一套现代化的 DevOps 流水线：代码提交后自动构建、单元 / 集成测试、镜像打包、灰度发布到 Kubernetes，并接入日志、指标监控与告警，缩短交付周期、提升稳定性。",
+    "updatedAt": "2026-01-07T10:00:00+08:00",
+    "description": "为中建数字科技公司一线作业人员打造现场作业与工单移动端，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "Gitlab/GitHub Actions 流水线",
-      "Docker 镜像与多阶段构建",
-      "Kubernetes 部署与灰度",
-      "自动化测试门禁",
-      "日志聚合与监控告警",
-      "回滚与发布看板"
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
     ],
     "deliverables": [
-      "CI/CD 配置与脚本",
-      "Docker / K8s 编排文件",
-      "监控大盘与告警规则",
-      "发布与回滚手册",
-      "内训文档与演示"
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
     ],
-    "publishedAt": "2026-05-28T11:00:00+08:00",
-    "publisher": { "id": "pub-007", "name": "极算科技", "avatar": "https://i.pravatar.cc/120?img=51", "verified": true, "rating": 4.7, "reviewCount": 11, "publishedCount": 4, "completionRate": 91 }
+    "publishedAt": "2026-01-12T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-007",
+      "name": "中建数字科技公司",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.8,
+      "reviewCount": 10,
+      "publishedCount": 7,
+      "completionRate": 88
+    }
   },
   {
     "id": "task-008",
-    "title": "跨境独立站建设",
-    "clientName": "海岚跨境",
-    "summary": "面向海外的电商独立站，支持多语言、多币种、Stripe 支付与 SEO 内容营销。",
-    "category": "web",
-    "stacks": ["react", "nextjs", "typescript"],
-    "deliveryMode": "milestone",
-    "budgetMin": 28000,
+    "title": "设备预测性维护与故障预警",
+    "clientName": "宝武钢铁集团",
+    "summary": "设备预测性维护与故障预警，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "django",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
     "budgetMax": 48000,
     "durationDays": 42,
-    "deadline": "2026-10-10",
+    "deadline": "2026-02-08",
     "status": "recruiting",
-    "updatedAt": "2026-06-13T10:15:00+08:00",
-    "description": "面向欧美市场的跨境品牌独立站，需支持多语言、多币种切换、Stripe / PayPal 支付、订阅式营销与博客内容 SEO。强调首屏性能、结构化数据与转化率优化。",
+    "updatedAt": "2026-02-08T10:00:00+08:00",
+    "description": "宝武钢铁集团希望引入 AI 能力建设设备预测性维护与故障预警，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "多语言 / 多币种切换",
-      "Stripe / PayPal 支付集成",
-      "SSR / SSG 性能优化",
-      "结构化数据与 SEO",
-      "邮件营销与弃单挽回",
-      "GA4 与转化埋点"
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
     ],
     "deliverables": [
-      "独立站源码（Next.js）",
-      "多语言文案与 CMS 接入",
-      "支付与订单对接文档",
-      "SEO 与性能报告",
-      "运营操作手册"
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
     ],
-    "publishedAt": "2026-05-25T09:00:00+08:00",
-    "publisher": { "id": "pub-008", "name": "海岚跨境", "avatar": "https://i.pravatar.cc/120?img=20", "verified": true, "rating": 4.8, "reviewCount": 14, "publishedCount": 5, "completionRate": 93 }
+    "publishedAt": "2026-02-13T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-008",
+      "name": "宝武钢铁集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 11,
+      "publishedCount": 8,
+      "completionRate": 89
+    }
   },
   {
     "id": "task-009",
-    "title": "智能客服对话机器人",
-    "clientName": "云问智能",
-    "summary": "基于大模型的智能客服，支持多轮对话、知识库检索与人工转接，可私有化部署。",
-    "category": "ai",
-    "stacks": ["python", "fastapi", "other"],
-    "deliveryMode": "hybrid",
-    "budgetMin": 35000,
-    "budgetMax": 60000,
-    "durationDays": 40,
-    "deadline": "2026-09-28",
+    "title": "工业大屏可视化体系",
+    "clientName": "万华化学集团",
+    "summary": "工业大屏可视化体系，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "nextjs"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 46,
+    "deadline": "2026-03-09",
     "status": "recruiting",
-    "updatedAt": "2026-06-12T14:00:00+08:00",
-    "description": "构建基于大语言模型的智能客服系统，支持多轮上下文对话、企业知识库 RAG 检索、意图识别与人工转接。需提供管理后台用于知识库维护与对话质检，并支持私有化部署以满足数据合规。",
+    "updatedAt": "2026-03-09T10:00:00+08:00",
+    "description": "万华化学集团多条业务线视觉与体验不统一，需要建设工业大屏可视化体系，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "多轮对话与上下文管理",
-      "知识库 RAG 检索增强",
-      "意图识别与人工转接",
-      "知识库管理后台",
-      "对话质检与统计",
-      "支持私有化部署"
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
     ],
     "deliverables": [
-      "对话引擎与服务代码",
-      "知识库 ingestion 流程",
-      "管理后台",
-      "API 文档与集成示例",
-      "部署与评测报告"
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
     ],
-    "publishedAt": "2026-05-22T10:00:00+08:00",
-    "publisher": { "id": "pub-009", "name": "云问智能", "avatar": "https://i.pravatar.cc/120?img=28", "verified": true, "rating": 4.6, "reviewCount": 8, "publishedCount": 3, "completionRate": 89 }
+    "publishedAt": "2026-03-14T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-009",
+      "name": "万华化学集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 12,
+      "publishedCount": 9,
+      "completionRate": 90
+    }
   },
   {
     "id": "task-010",
-    "title": "外卖配送 App 重构",
-    "clientName": "食刻外卖",
-    "summary": "外卖 App 性能与体验重构，优化下单链路、地图调度与骑手端实时定位。",
-    "category": "mobile",
-    "stacks": ["flutter", "typescript", "nodejs"],
+    "title": "集团数据中台建设",
+    "clientName": "东风汽车制造",
+    "summary": "集团数据中台建设，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "汽车出行",
     "deliveryMode": "milestone",
-    "budgetMin": 30000,
-    "budgetMax": 55000,
+    "budgetMin": 44000,
+    "budgetMax": 64000,
     "durationDays": 50,
-    "deadline": "2026-10-20",
+    "deadline": "2026-04-10",
     "status": "recruiting",
-    "updatedAt": "2026-06-11T15:45:00+08:00",
-    "description": "对现有外卖 App 进行重构，采用 Flutter 统一多端体验。重点优化下单链路转化、商家接单与骑手调度的实时性、地图轨迹与推送送达率，并降低崩溃与启动耗时。",
+    "updatedAt": "2026-04-10T10:00:00+08:00",
+    "description": "东风汽车制造需要完成集团数据中台建设，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "Flutter 跨端统一",
-      "下单链路转化优化",
-      "骑手实时定位与调度",
-      "地图轨迹与ETA",
-      "推送送达率提升",
-      "崩溃率与启动性能优化"
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
     ],
     "deliverables": [
-      "Flutter 应用源码",
-      "调度与地图服务",
-      "性能与稳定性报告",
-      "双端上架素材",
-      "3 个月维护"
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
     ],
-    "publishedAt": "2026-05-18T09:30:00+08:00",
-    "publisher": { "id": "pub-010", "name": "食刻外卖", "avatar": "https://i.pravatar.cc/120?img=60", "verified": true, "rating": 4.7, "reviewCount": 19, "publishedCount": 6, "completionRate": 92 }
+    "publishedAt": "2026-04-15T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-010",
+      "name": "东风汽车制造",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 13,
+      "publishedCount": 1,
+      "completionRate": 91
+    }
   },
   {
     "id": "task-011",
-    "title": "数据可视化大屏设计",
-    "clientName": "城投智脑",
-    "summary": "城市级数据指挥大屏，融合地图、实时指标与动效，支持多数据源接入与定时刷新。",
-    "category": "design-system",
-    "stacks": ["vue", "typescript", "other"],
-    "deliveryMode": "milestone",
-    "budgetMin": 16000,
-    "budgetMax": 30000,
-    "durationDays": 25,
-    "deadline": "2026-09-05",
+    "title": "供应链协同与采购平台",
+    "clientName": "三一重工股份",
+    "summary": "供应链协同与采购平台，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 54,
+    "deadline": "2026-12-11",
     "status": "recruiting",
-    "updatedAt": "2026-06-10T10:00:00+08:00",
-    "description": "为城市运营中心设计并交付一套数据可视化指挥大屏，融合 GIS 地图、关键指标卡片、实时滚动列表与流畅动效。需支持多数据源接入、定时刷新与告警高亮，兼顾 4K 大屏的清晰度与远距离可读性。",
+    "updatedAt": "2026-05-11T10:00:00+08:00",
+    "description": "三一重工股份（智能制造领域）需要一套供应链协同与采购平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "GIS 地图与图层叠加",
-      "实时指标与告警高亮",
-      "多数据源接入与定时刷新",
-      "4K 分辨率适配",
-      "动效流畅不卡顿",
-      "暗色主题与高对比度"
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
     ],
     "deliverables": [
-      "大屏前端源码",
-      "设计稿与动效说明",
-      "数据接入文档",
-      "部署与巡检手册",
-      "1 个月维护"
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
     ],
-    "publishedAt": "2026-05-15T09:00:00+08:00",
-    "publisher": { "id": "pub-011", "name": "城投智脑", "avatar": "https://i.pravatar.cc/120?img=48", "verified": true, "rating": 4.5, "reviewCount": 7, "publishedCount": 3, "completionRate": 87 }
+    "publishedAt": "2026-05-16T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-011",
+      "name": "三一重工股份",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 14,
+      "publishedCount": 2,
+      "completionRate": 92
+    }
   },
   {
     "id": "task-012",
-    "title": "在线教育平台",
-    "clientName": "知行学院",
-    "summary": "在线学习平台，含课程、直播、作业、考试与学习进度追踪，支持多端学习。",
-    "category": "web",
-    "stacks": ["react", "nestjs", "typescript"],
-    "deliveryMode": "milestone",
-    "budgetMin": 32000,
-    "budgetMax": 55000,
-    "durationDays": 48,
-    "deadline": "2026-10-15",
+    "title": "安全隐患随手拍 App",
+    "clientName": "中铁建信息中心",
+    "summary": "安全隐患随手拍 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 14,
+    "deadline": "2026-01-12",
     "status": "recruiting",
-    "updatedAt": "2026-06-09T11:30:00+08:00",
-    "description": "打造一站式在线学习平台，覆盖课程目录、视频点播、直播课堂、作业与考试、学习进度与证书发放。需支持多端学习、互动白板与讨论区，并提供讲师后台与运营数据看板。",
+    "updatedAt": "2026-06-12T10:00:00+08:00",
+    "description": "为中铁建信息中心一线作业人员打造安全隐患随手拍 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "课程目录与视频点播",
-      "直播课堂与互动白板",
-      "作业 / 考试与自动批改",
-      "学习进度与证书发放",
-      "讲师与运营后台",
-      "多端自适应"
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
     ],
     "deliverables": [
-      "平台前端源码",
-      "后端服务（NestJS）",
-      "直播与白板对接文档",
-      "后台与数据看板",
-      "3 个月维护"
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
     ],
-    "publishedAt": "2026-05-12T10:00:00+08:00",
-    "publisher": { "id": "pub-012", "name": "知行学院", "avatar": "https://i.pravatar.cc/120?img=40", "verified": true, "rating": 4.8, "reviewCount": 16, "publishedCount": 5, "completionRate": 93 }
+    "publishedAt": "2026-06-17T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-012",
+      "name": "中铁建信息中心",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 15,
+      "publishedCount": 3,
+      "completionRate": 93
+    }
   },
   {
     "id": "task-013",
-    "title": "个性化推荐系统",
-    "clientName": "拾光内容",
-    "summary": "内容推荐系统，基于用户行为与内容画像，支持多路召回与实时排序。",
+    "title": "工艺参数智能优化",
+    "clientName": "国家电网某省",
+    "summary": "工艺参数智能优化，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
     "category": "ai",
-    "stacks": ["python", "go", "other"],
-    "deliveryMode": "hybrid",
-    "budgetMin": 40000,
-    "budgetMax": 70000,
-    "durationDays": 50,
-    "deadline": "2026-10-25",
+    "stacks": [
+      "python",
+      "fastapi",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "milestone",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 18,
+    "deadline": "2026-02-13",
     "status": "recruiting",
-    "updatedAt": "2026-06-08T14:20:00+08:00",
-    "description": "为内容平台构建个性化推荐系统，基于用户行为序列与内容画像，实现多路召回（协同过滤 / 向量召回 / 热门）与实时排序（精排模型）。需提供离线评估指标与线上 A/B 实验框架。",
+    "updatedAt": "2026-01-13T10:00:00+08:00",
+    "description": "国家电网某省希望引入 AI 能力建设工艺参数智能优化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "用户行为与内容画像构建",
-      "多路召回（CF / 向量 / 热门）",
-      "精排模型与实时打分",
-      "离线评估指标",
-      "A/B 实验框架",
-      "冷启动策略"
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
     ],
     "deliverables": [
-      "召回与排序服务",
-      "特征工程脚本",
-      "评估与实验看板",
-      "模型与训练流程",
-      "部署与监控文档"
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
     ],
-    "publishedAt": "2026-05-10T09:00:00+08:00",
-    "publisher": { "id": "pub-013", "name": "拾光内容", "avatar": "https://i.pravatar.cc/120?img=45", "verified": true, "rating": 4.6, "reviewCount": 10, "publishedCount": 4, "completionRate": 90 }
+    "publishedAt": "2026-01-18T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-013",
+      "name": "国家电网某省",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.7,
+      "reviewCount": 16,
+      "publishedCount": 4,
+      "completionRate": 94
+    }
   },
   {
     "id": "task-014",
-    "title": "微服务架构改造",
-    "clientName": "融通金融",
-    "summary": "单体系统拆分为微服务，含服务治理、网关、配置中心与链路追踪。",
-    "category": "other",
-    "stacks": ["go", "nestjs", "other"],
-    "deliveryMode": "hourly",
-    "budgetMin": 38000,
-    "budgetMax": 65000,
-    "durationDays": 55,
-    "deadline": "2026-11-01",
+    "title": "数字工厂 UI Kit",
+    "clientName": "中粮集团数字部",
+    "summary": "数字工厂 UI Kit，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "vue",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 22,
+    "deadline": "2026-03-14",
     "status": "recruiting",
-    "updatedAt": "2026-06-07T16:00:00+08:00",
-    "description": "将核心单体系统逐步拆分为微服务架构，建立服务注册发现、API 网关、统一配置中心、熔断限流与分布式链路追踪。要求平滑迁移、数据一致性保障，并输出架构治理规范。",
+    "updatedAt": "2026-02-14T10:00:00+08:00",
+    "description": "中粮集团数字部多条业务线视觉与体验不统一，需要建设数字工厂 UI Kit，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "服务拆分与领域建模",
-      "API 网关与服务治理",
-      "统一配置与注册中心",
-      "熔断限流与链路追踪",
-      "数据一致性与灰度迁移",
-      "架构治理规范文档"
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
     ],
     "deliverables": [
-      "微服务源码与脚手架",
-      "网关与治理组件",
-      "迁移与回滚方案",
-      "架构设计文档",
-      "内训与演练"
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
     ],
-    "publishedAt": "2026-05-06T10:00:00+08:00",
-    "publisher": { "id": "pub-014", "name": "融通金融", "avatar": "https://i.pravatar.cc/120?img=8", "verified": true, "rating": 4.9, "reviewCount": 21, "publishedCount": 9, "completionRate": 96 }
+    "publishedAt": "2026-02-19T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-014",
+      "name": "中粮集团数字部",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 17,
+      "publishedCount": 5,
+      "completionRate": 95
+    }
   },
   {
     "id": "task-015",
-    "title": "品牌 VI 升级",
-    "clientName": "初见咖啡",
-    "summary": "品牌视觉系统升级，含 Logo 优化、色彩体系、字体规范与线上线下应用延展。",
-    "category": "design-system",
-    "stacks": ["other", "other", "other"],
-    "deliveryMode": "milestone",
-    "budgetMin": 12000,
-    "budgetMax": 22000,
-    "durationDays": 22,
-    "deadline": "2026-08-25",
+    "title": "DevOps 与 CI/CD 流水线",
+    "clientName": "徐工集团",
+    "summary": "DevOps 与 CI/CD 流水线，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nodejs",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 26,
+    "deadline": "2026-04-15",
     "status": "recruiting",
-    "updatedAt": "2026-06-06T10:30:00+08:00",
-    "description": "为连锁咖啡品牌升级视觉识别系统：优化 Logo 与图形语言，建立色彩、字体、版式与图标规范，并延展到门店物料、包装、菜单与线上触点，形成统一且温暖的品牌气质。",
+    "updatedAt": "2026-03-15T10:00:00+08:00",
+    "description": "徐工集团需要完成DevOps 与 CI/CD 流水线，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "Logo 优化与图形语言",
-      "色彩 / 字体 / 版式规范",
-      "图标与插画风格",
-      "门店与包装物料延展",
-      "线上触点视觉适配",
-      "品牌使用手册"
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
     ],
     "deliverables": [
-      "VI 手册（PDF）",
-      "Logo 与图形源文件",
-      "物料设计稿",
-      "线上视觉素材",
-      "字体授权说明"
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
     ],
-    "publishedAt": "2026-05-03T09:00:00+08:00",
-    "publisher": { "id": "pub-015", "name": "初见咖啡", "avatar": "https://i.pravatar.cc/120?img=9", "verified": false, "rating": 4.4, "reviewCount": 5, "publishedCount": 2, "completionRate": 84 }
+    "publishedAt": "2026-03-20T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-015",
+      "name": "徐工集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 18,
+      "publishedCount": 6,
+      "completionRate": 96
+    }
   },
   {
     "id": "task-016",
-    "title": "社区社交 App",
-    "clientName": "邻聚生活",
-    "summary": "邻里社区社交 App，含动态广场、兴趣圈子、即时通讯与本地生活服务。",
-    "category": "mobile",
-    "stacks": ["flutter", "nodejs", "other"],
-    "deliveryMode": "milestone",
-    "budgetMin": 26000,
-    "budgetMax": 45000,
-    "durationDays": 44,
-    "deadline": "2026-10-08",
+    "title": "设备资产运维管理系统",
+    "clientName": "中船重工",
+    "summary": "设备资产运维管理系统，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 30,
+    "deadline": "2026-12-16",
     "status": "recruiting",
-    "updatedAt": "2026-06-05T15:00:00+08:00",
-    "description": "打造邻里社区社交应用，提供动态广场、兴趣圈子、图文 / 视频发布、即时通讯与本地生活服务入口。强调内容审核、互动即时性与基于地理位置的邻里推荐。",
+    "updatedAt": "2026-04-16T10:00:00+08:00",
+    "description": "中船重工（航天军工领域）需要一套设备资产运维管理系统，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "动态广场与兴趣圈子",
-      "图文 / 视频发布与互动",
-      "即时通讯（IM）",
-      "内容审核与举报",
-      "基于地理位置的推荐",
-      "消息推送"
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
     ],
     "deliverables": [
-      "App 源码（Flutter）",
-      "IM 与推送服务",
-      "内容审核后台",
-      "双端上架素材",
-      "3 个月维护"
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
     ],
-    "publishedAt": "2026-04-29T09:00:00+08:00",
-    "publisher": { "id": "pub-016", "name": "邻聚生活", "avatar": "https://i.pravatar.cc/120?img=58", "verified": true, "rating": 4.5, "reviewCount": 9, "publishedCount": 3, "completionRate": 88 }
+    "publishedAt": "2026-04-21T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-016",
+      "name": "中船重工",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.4,
+      "reviewCount": 19,
+      "publishedCount": 7,
+      "completionRate": 82
+    }
   },
   {
     "id": "task-017",
-    "title": "OCR 票据识别服务",
-    "clientName": "捷账财务",
-    "summary": "发票 / 收据 OCR 识别服务，提取关键字段并校验，支持批量与导出。",
-    "category": "ai",
-    "stacks": ["python", "fastapi", "other"],
+    "title": "移动办公与审批 App",
+    "clientName": "中核能源",
+    "summary": "移动办公与审批 App，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "能源电力",
     "deliveryMode": "milestone",
-    "budgetMin": 18000,
-    "budgetMax": 32000,
-    "durationDays": 28,
-    "deadline": "2026-09-12",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 34,
+    "deadline": "2026-01-17",
     "status": "recruiting",
-    "updatedAt": "2026-06-04T11:00:00+08:00",
-    "description": "开发票据 OCR 识别服务，能够从发票、收据、报销单中提取关键字段（金额、日期、税号、明细等）并进行格式校验与去重。需支持批量上传、Excel 导出与对接财务系统的 API。",
+    "updatedAt": "2026-05-17T10:00:00+08:00",
+    "description": "为中核能源一线作业人员打造移动办公与审批 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "发票 / 收据字段提取",
-      "金额与税号校验",
-      "批量上传与去重",
-      "Excel 导出",
-      "开放 API 对接财务系统",
-      "识别准确率 > 98%"
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
     ],
     "deliverables": [
-      "OCR 服务源码",
-      "模型与训练数据说明",
-      "API 文档",
-      "管理后台",
-      "部署文档"
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
     ],
-    "publishedAt": "2026-04-26T09:00:00+08:00",
-    "publisher": { "id": "pub-017", "name": "捷账财务", "avatar": "https://i.pravatar.cc/120?img=36", "verified": true, "rating": 4.6, "reviewCount": 8, "publishedCount": 3, "completionRate": 89 }
+    "publishedAt": "2026-05-22T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-017",
+      "name": "中核能源",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 20,
+      "publishedCount": 8,
+      "completionRate": 83
+    }
   },
   {
     "id": "task-018",
-    "title": "内容资讯门户",
-    "clientName": "潮声传媒",
-    "summary": "行业资讯门户，含专栏、专题、搜索与订阅，支持内容运营与 SEO 增长。",
-    "category": "web",
-    "stacks": ["vue", "nextjs", "typescript"],
+    "title": "能耗预测与排产优化",
+    "clientName": "海尔智家",
+    "summary": "能耗预测与排产优化，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "智能制造",
     "deliveryMode": "milestone",
-    "budgetMin": 20000,
-    "budgetMax": 36000,
-    "durationDays": 32,
-    "deadline": "2026-09-20",
-    "status": "recruiting",
-    "updatedAt": "2026-06-03T13:40:00+08:00",
-    "description": "搭建行业资讯门户，支持专栏作者、专题策划、全文搜索、邮件订阅与个性化推荐。强调内容编辑体验、SEO 增长与阅读性能，并提供运营数据看板。",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 38,
+    "deadline": "2026-02-18",
+    "status": "in-progress",
+    "updatedAt": "2026-06-18T10:00:00+08:00",
+    "description": "海尔智家希望引入 AI 能力建设能耗预测与排产优化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "专栏作者与专题策划",
-      "全文搜索与标签",
-      "邮件订阅与推送",
-      "个性化推荐位",
-      "SEO 与阅读性能优化",
-      "运营数据看板"
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
     ],
     "deliverables": [
-      "门户前端源码",
-      "内容管理后台",
-      "搜索与推荐服务",
-      "SEO 与性能报告",
-      "2 个月维护"
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
     ],
-    "publishedAt": "2026-04-23T09:00:00+08:00",
-    "publisher": { "id": "pub-018", "name": "潮声传媒", "avatar": "https://i.pravatar.cc/120?img=41", "verified": true, "rating": 4.7, "reviewCount": 13, "publishedCount": 5, "completionRate": 91 }
+    "publishedAt": "2026-06-23T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-018",
+      "name": "海尔智家",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 21,
+      "publishedCount": 9,
+      "completionRate": 84
+    }
   },
   {
     "id": "task-019",
-    "title": "数据库迁移与分库分表",
-    "clientName": "海量数科",
-    "summary": "核心库从单库迁移到分库分表，含数据校验、双写灰度与回滚预案。",
-    "category": "other",
-    "stacks": ["go", "python", "other"],
-    "deliveryMode": "hourly",
-    "budgetMin": 26000,
-    "budgetMax": 45000,
-    "durationDays": 38,
-    "deadline": "2026-10-05",
+    "title": "数据中台界面规范",
+    "clientName": "宁德时代",
+    "summary": "数据中台界面规范，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 42,
+    "deadline": "2026-03-19",
     "status": "recruiting",
-    "updatedAt": "2026-06-02T16:10:00+08:00",
-    "description": "将核心业务库从单库单表迁移到分库分表架构，提升容量与并发。需设计分片键、数据校验与同步、双写灰度切换和完整回滚预案，并保障迁移期间业务零中断。",
+    "updatedAt": "2026-01-19T10:00:00+08:00",
+    "description": "宁德时代多条业务线视觉与体验不统一，需要建设数据中台界面规范，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "分片键与路由设计",
-      "数据校验与同步",
-      "双写灰度切换",
-      "回滚预案",
-      "迁移期间零中断",
-      "容量与性能评估"
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
     ],
     "deliverables": [
-      "分库分表中间件配置",
-      "迁移与校验脚本",
-      "切换与回滚方案",
-      "架构设计文档",
-      "压测报告"
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
     ],
-    "publishedAt": "2026-04-20T09:00:00+08:00",
-    "publisher": { "id": "pub-019", "name": "海量数科", "avatar": "https://i.pravatar.cc/120?img=66", "verified": true, "rating": 4.8, "reviewCount": 17, "publishedCount": 6, "completionRate": 94 }
+    "publishedAt": "2026-01-24T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-019",
+      "name": "宁德时代",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.6,
+      "reviewCount": 22,
+      "publishedCount": 1,
+      "completionRate": 85
+    }
   },
   {
     "id": "task-020",
-    "title": "移动端 UI Kit",
-    "clientName": " PixelWorks 设计",
-    "summary": "移动端 UI 组件库，含 60+ 组件、深浅主题与 Figma 同步，开箱即用。",
-    "category": "design-system",
-    "stacks": ["react", "typescript", "other"],
-    "deliveryMode": "milestone",
-    "budgetMin": 14000,
-    "budgetMax": 26000,
-    "durationDays": 24,
-    "deadline": "2026-09-02",
+    "title": "微服务架构改造",
+    "clientName": "隆基绿能",
+    "summary": "微服务架构改造，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "nodejs",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 46,
+    "deadline": "2026-04-20",
     "status": "recruiting",
-    "updatedAt": "2026-06-01T10:20:00+08:00",
-    "description": "交付一套高质量的移动端 UI Kit，覆盖 60+ 常用组件（导航、列表、表单、弹层、卡片等），支持深浅主题、暗黑模式与多端适配，并提供 Figma 源文件与代码组件双向一致。",
+    "updatedAt": "2026-02-20T10:00:00+08:00",
+    "description": "隆基绿能需要完成微服务架构改造，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "60+ 移动端组件",
-      "深浅 / 暗黑主题",
-      "Figma 源文件同步",
-      "交互动效与状态",
-      "无障碍适配",
-      "使用文档与示例"
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
     ],
     "deliverables": [
-      "组件库源码（React Native / Flutter）",
-      "Figma UI Kit 文件",
-      "主题与令牌配置",
-      "文档站",
-      "1 个月维护"
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
     ],
-    "publishedAt": "2026-04-17T09:00:00+08:00",
-    "publisher": { "id": "pub-020", "name": "PixelWorks 设计", "avatar": "https://i.pravatar.cc/120?img=27", "verified": true, "rating": 4.7, "reviewCount": 11, "publishedCount": 4, "completionRate": 90 }
+    "publishedAt": "2026-02-25T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-020",
+      "name": "隆基绿能",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 23,
+      "publishedCount": 2,
+      "completionRate": 86
+    }
   },
   {
     "id": "task-021",
-    "title": "通用后台管理模板",
-    "clientName": "迅搭低代码",
-    "summary": "开箱即用的中后台模板，含布局、权限、表格、表单与图表，支持主题定制。",
-    "category": "design-system",
-    "stacks": ["vue", "typescript", "other"],
+    "title": "能源管理与碳排放监测平台",
+    "clientName": "中铝集团",
+    "summary": "能源管理与碳排放监测平台，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "钢铁化工",
     "deliveryMode": "milestone",
-    "budgetMin": 13000,
-    "budgetMax": 24000,
-    "durationDays": 21,
-    "deadline": "2026-08-28",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 50,
+    "deadline": "2026-12-21",
     "status": "recruiting",
-    "updatedAt": "2026-05-30T11:00:00+08:00",
-    "description": "交付一套通用的中后台管理模板，含可配置布局、RBAC 权限、数据表格、复杂表单、图表与常用业务页面。支持主题定制与暗色模式，便于二次开发快速搭建内部系统。",
+    "updatedAt": "2026-03-21T10:00:00+08:00",
+    "description": "中铝集团（钢铁化工领域）需要一套能源管理与碳排放监测平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "可配置布局与菜单",
-      "RBAC 权限与按钮级控制",
-      "数据表格与复杂表单",
-      "图表与仪表盘",
-      "主题与暗色模式",
-      "完整的二次开发文档"
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
     ],
     "deliverables": [
-      "模板源码（Vue3 + TS）",
-      "设计稿与组件说明",
-      "示例业务页面",
-      "开发文档",
-      "1 个月维护"
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
     ],
-    "publishedAt": "2026-04-14T09:00:00+08:00",
-    "publisher": { "id": "pub-021", "name": "迅搭低代码", "avatar": "https://i.pravatar.cc/120?img=52", "verified": true, "rating": 4.6, "reviewCount": 9, "publishedCount": 3, "completionRate": 89 }
+    "publishedAt": "2026-03-26T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-021",
+      "name": "中铝集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 24,
+      "publishedCount": 3,
+      "completionRate": 87
+    }
   },
   {
     "id": "task-022",
-    "title": "语音转文字服务",
-    "clientName": "声扬传媒",
-    "summary": "实时 / 离线语音转写服务，支持中英文、标点恢复与说话人区分。",
-    "category": "ai",
-    "stacks": ["python", "fastapi", "other"],
-    "deliveryMode": "hybrid",
-    "budgetMin": 24000,
-    "budgetMax": 42000,
-    "durationDays": 34,
-    "deadline": "2026-09-22",
+    "title": "物流与仓储调度 App",
+    "clientName": "招商局集团",
+    "summary": "物流与仓储调度 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 54,
+    "deadline": "2026-01-22",
     "status": "recruiting",
-    "updatedAt": "2026-05-29T14:00:00+08:00",
-    "description": "构建语音转文字服务，支持实时流式转写与离线文件转写，覆盖中英文混说、自动标点恢复与说话人区分。提供 API 与简单管理后台，适合会议纪要、字幕生成等场景。",
+    "updatedAt": "2026-04-22T10:00:00+08:00",
+    "description": "为招商局集团一线作业人员打造物流与仓储调度 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "实时流式与离线转写",
-      "中英文混说识别",
-      "自动标点与断句",
-      "说话人区分",
-      "API 与管理后台",
-      "转写准确率行业领先"
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
     ],
     "deliverables": [
-      "转写服务源码",
-      "模型与部署说明",
-      "API 文档与示例",
-      "管理后台",
-      "评测报告"
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
     ],
-    "publishedAt": "2026-04-12T09:00:00+08:00",
-    "publisher": { "id": "pub-022", "name": "声扬传媒", "avatar": "https://i.pravatar.cc/120?img=47", "verified": true, "rating": 4.5, "reviewCount": 7, "publishedCount": 3, "completionRate": 87 }
+    "publishedAt": "2026-04-27T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-022",
+      "name": "招商局集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.3,
+      "reviewCount": 25,
+      "publishedCount": 4,
+      "completionRate": 88
+    }
   },
   {
     "id": "task-023",
-    "title": "性能优化与压力测试",
-    "clientName": "聚量电商",
-    "summary": "全链路性能优化与压测，定位瓶颈、提升吞吐并保障大促稳定性。",
-    "category": "other",
-    "stacks": ["go", "python", "other"],
-    "deliveryMode": "hourly",
-    "budgetMin": 16000,
-    "budgetMax": 30000,
-    "durationDays": 20,
-    "deadline": "2026-08-22",
+    "title": "作业现场安全行为识别",
+    "clientName": "华润创业",
+    "summary": "作业现场安全行为识别，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "react"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 14,
+    "deadline": "2026-02-23",
     "status": "recruiting",
-    "updatedAt": "2026-05-28T16:30:00+08:00",
-    "description": "对核心交易链路进行全链路性能优化与压力测试：定位数据库、缓存、接口与前端瓶颈，输出优化方案并落地，建立常态化压测与容量评估机制，保障大促期间稳定性。",
+    "updatedAt": "2026-05-23T10:00:00+08:00",
+    "description": "华润创业希望引入 AI 能力建设作业现场安全行为识别，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "全链路压测方案",
-      "瓶颈定位与优化",
-      "缓存与异步化改造",
-      "前端性能优化",
-      "容量评估模型",
-      "常态化压测机制"
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
     ],
     "deliverables": [
-      "压测脚本与报告",
-      "优化前后对比",
-      "容量评估文档",
-      "监控与告警配置",
-      "复盘与建议"
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
     ],
-    "publishedAt": "2026-04-09T09:00:00+08:00",
-    "publisher": { "id": "pub-023", "name": "聚量电商", "avatar": "https://i.pravatar.cc/120?img=68", "verified": true, "rating": 4.7, "reviewCount": 14, "publishedCount": 5, "completionRate": 92 }
+    "publishedAt": "2026-05-01T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-023",
+      "name": "华润创业",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 26,
+      "publishedCount": 5,
+      "completionRate": 89
+    }
   },
   {
     "id": "task-024",
-    "title": "医院预约挂号系统",
-    "clientName": "仁和医疗",
-    "summary": "在线预约挂号与分时段就诊系统，含号源、支付、提醒与导诊。",
-    "category": "web",
-    "stacks": ["vue", "nestjs", "typescript"],
-    "deliveryMode": "milestone",
-    "budgetMin": 22000,
-    "budgetMax": 40000,
-    "durationDays": 36,
-    "deadline": "2026-09-29",
+    "title": "集团品牌 VI 升级",
+    "clientName": "中交建集团",
+    "summary": "集团品牌 VI 升级，面向建筑工程场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "nextjs"
+    ],
+    "industry": "建筑工程",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 18,
+    "deadline": "2026-03-24",
     "status": "recruiting",
-    "updatedAt": "2026-05-27T10:10:00+08:00",
-    "description": "为医院搭建在线预约挂号系统，支持科室 / 医生查询、分时段号源、在线支付、就诊提醒与智能导诊。需对接院内 HIS 系统，保障高并发抢号场景下的稳定性与公平性。",
+    "updatedAt": "2026-06-24T10:00:00+08:00",
+    "description": "中交建集团多条业务线视觉与体验不统一，需要建设集团品牌 VI 升级，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "科室 / 医生与号源查询",
-      "分时段预约与支付",
-      "就诊提醒与导诊",
-      "对接院内 HIS 系统",
-      "高并发抢号防护",
-      "管理与统计后台"
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
     ],
     "deliverables": [
-      "患者端源码",
-      "后端服务（NestJS）",
-      "HIS 对接文档",
-      "管理后台",
-      "2 个月维护"
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
     ],
-    "publishedAt": "2026-04-06T09:00:00+08:00",
-    "publisher": { "id": "pub-024", "name": "仁和医疗", "avatar": "https://i.pravatar.cc/120?img=30", "verified": true, "rating": 4.6, "reviewCount": 8, "publishedCount": 3, "completionRate": 88 }
+    "publishedAt": "2026-06-02T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-024",
+      "name": "中交建集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 27,
+      "publishedCount": 6,
+      "completionRate": 90
+    }
   },
   {
     "id": "task-025",
-    "title": "智能家居控制 App",
-    "clientName": "栖智物联",
-    "summary": "智能家居 App，支持设备配网、场景联动、定时与远程控制及语音控制。",
-    "category": "mobile",
-    "stacks": ["flutter", "nodejs", "other"],
+    "title": "数据库国产化迁移",
+    "clientName": "中电科数字",
+    "summary": "数据库国产化迁移，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nestjs",
+      "other"
+    ],
+    "industry": "航天军工",
     "deliveryMode": "milestone",
-    "budgetMin": 24000,
-    "budgetMax": 42000,
-    "durationDays": 40,
-    "deadline": "2026-10-03",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 22,
+    "deadline": "2026-04-25",
     "status": "recruiting",
-    "updatedAt": "2026-05-26T15:20:00+08:00",
-    "description": "开发智能家居控制 App，支持多种设备快速配网、房间分组、场景联动、定时任务与远程控制，并接入语音助手。强调设备响应实时性、离线可用与家庭成员多账号管理。",
+    "updatedAt": "2026-01-25T10:00:00+08:00",
+    "description": "中电科数字需要完成数据库国产化迁移，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "设备配网与房间分组",
-      "场景联动与定时",
-      "远程控制与状态同步",
-      "语音控制接入",
-      "离线可用",
-      "家庭多账号管理"
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
     ],
     "deliverables": [
-      "App 源码（Flutter）",
-      "设备接入 SDK 对接",
-      "管理后台",
-      "双端上架素材",
-      "3 个月维护"
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
     ],
-    "publishedAt": "2026-04-03T09:00:00+08:00",
-    "publisher": { "id": "pub-025", "name": "栖智物联", "avatar": "https://i.pravatar.cc/120?img=59", "verified": true, "rating": 4.5, "reviewCount": 10, "publishedCount": 4, "completionRate": 89 }
+    "publishedAt": "2026-01-03T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-025",
+      "name": "中电科数字",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 28,
+      "publishedCount": 7,
+      "completionRate": 91
+    }
   },
   {
     "id": "task-026",
-    "title": "交互动效设计规范",
-    "clientName": "流光交互",
-    "summary": "产品级动效规范，含运动曲线、时长、转场与微交互指南及可复用示例。",
-    "category": "design-system",
-    "stacks": ["react", "typescript", "other"],
+    "title": "安全生产与环保监管平台",
+    "clientName": "中航工业",
+    "summary": "安全生产与环保监管平台，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
     "deliveryMode": "milestone",
-    "budgetMin": 10000,
-    "budgetMax": 20000,
-    "durationDays": 18,
-    "deadline": "2026-08-18",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 26,
+    "deadline": "2026-12-26",
     "status": "recruiting",
-    "updatedAt": "2026-05-25T11:00:00+08:00",
-    "description": "为产品建立统一的交互动效规范：定义运动曲线、时长、层级与转场原则，覆盖按钮反馈、加载、出现 / 消失、页面切换等场景，输出可复用的动效示例与代码片段，并兼顾无障碍降级。",
+    "updatedAt": "2026-02-26T10:00:00+08:00",
+    "description": "中航工业（航天军工领域）需要一套安全生产与环保监管平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "运动曲线与时长规范",
-      "出现 / 消失与转场原则",
-      "微交互与反馈示例",
-      "可复用代码片段",
-      "无障碍降级方案",
-      "动效规范文档"
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
     ],
     "deliverables": [
-      "动效规范文档",
-      "示例组件源码",
-      "Figma / 原型演示",
-      "设计令牌（时长 / 曲线）",
-      "1 个月答疑"
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
     ],
-    "publishedAt": "2026-03-30T09:00:00+08:00",
-    "publisher": { "id": "pub-026", "name": "流光交互", "avatar": "https://i.pravatar.cc/120?img=23", "verified": false, "rating": 4.4, "reviewCount": 4, "publishedCount": 2, "completionRate": 83 }
+    "publishedAt": "2026-02-04T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-026",
+      "name": "中航工业",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 29,
+      "publishedCount": 8,
+      "completionRate": 92
+    }
   },
   {
     "id": "task-027",
-    "title": "Web 安全渗透测试",
-    "clientName": "盾安安全",
-    "summary": "对 Web 与 API 进行渗透测试，输出漏洞报告与修复建议并协助复测。",
-    "category": "other",
-    "stacks": ["python", "go", "other"],
-    "deliveryMode": "milestone",
-    "budgetMin": 18000,
-    "budgetMax": 35000,
-    "durationDays": 18,
-    "deadline": "2026-08-15",
-    "status": "in-progress",
-    "updatedAt": "2026-05-24T14:00:00+08:00",
-    "description": "对核心 Web 应用与开放 API 进行安全渗透测试，覆盖 OWASP Top 10 风险（注入、越权、XSS、配置等），输出含复现步骤与风险等级的漏洞报告，提供修复建议并协助复测闭环。",
+    "title": "车间安灯与看板移动端",
+    "clientName": "中国电信政企",
+    "summary": "车间安灯与看板移动端，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 30,
+    "deadline": "2026-01-27",
+    "status": "recruiting",
+    "updatedAt": "2026-03-27T10:00:00+08:00",
+    "description": "为中国电信政企一线作业人员打造车间安灯与看板移动端，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "OWASP Top 10 覆盖",
-      "认证 / 越权 / 注入测试",
-      "API 安全测试",
-      "漏洞复现与风险评级",
-      "修复建议与复测",
-      "保密与合规约定"
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
     ],
     "deliverables": [
-      "渗透测试报告",
-      "漏洞复现录屏 / 截图",
-      "修复建议清单",
-      "复测报告",
-      "安全加固建议"
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
     ],
-    "publishedAt": "2026-03-27T09:00:00+08:00",
-    "publisher": { "id": "pub-027", "name": "盾安安全", "avatar": "https://i.pravatar.cc/120?img=50", "verified": true, "rating": 4.8, "reviewCount": 15, "publishedCount": 6, "completionRate": 94 }
+    "publishedAt": "2026-03-05T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-027",
+      "name": "中国电信政企",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 30,
+      "publishedCount": 9,
+      "completionRate": 93
+    }
   },
   {
     "id": "task-028",
-    "title": "区块链数据看板",
-    "clientName": "链视科技",
-    "summary": "链上数据可视化看板，含地址追踪、链上指标与实时告警。",
-    "category": "web",
-    "stacks": ["react", "go", "typescript"],
-    "deliveryMode": "milestone",
-    "budgetMin": 26000,
-    "budgetMax": 46000,
-    "durationDays": 38,
-    "deadline": "2026-10-12",
+    "title": "智能排产与调度优化",
+    "clientName": "联通数科",
+    "summary": "智能排产与调度优化，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "django",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 34,
+    "deadline": "2026-02-01",
     "status": "recruiting",
-    "updatedAt": "2026-05-23T10:30:00+08:00",
-    "description": "构建链上数据可视化看板，支持地址余额与交易追踪、链上指标统计、异常监控与实时告警。需对接多条链节点 / 索引服务，并提供高吞吐的实时数据更新与交互式图表。",
+    "updatedAt": "2026-04-01T10:00:00+08:00",
+    "description": "联通数科希望引入 AI 能力建设智能排产与调度优化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "多链节点 / 索引对接",
-      "地址与交易追踪",
-      "链上指标统计",
-      "异常监控与告警",
-      "实时数据更新",
-      "交互式图表"
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
     ],
     "deliverables": [
-      "看板前端源码",
-      "数据采集与服务",
-      "对接文档",
-      "告警与监控配置",
-      "2 个月维护"
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
     ],
-    "publishedAt": "2026-03-24T09:00:00+08:00",
-    "publisher": { "id": "pub-028", "name": "链视科技", "avatar": "https://i.pravatar.cc/120?img=13", "verified": true, "rating": 4.6, "reviewCount": 9, "publishedCount": 4, "completionRate": 90 }
+    "publishedAt": "2026-04-06T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-028",
+      "name": "联通数科",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.8,
+      "reviewCount": 31,
+      "publishedCount": 1,
+      "completionRate": 94
+    }
   },
   {
     "id": "task-029",
-    "title": "AI 内容生成平台",
-    "clientName": "文澜创意",
-    "summary": "营销内容 AI 生成平台，含文案、配图、多平台模板与品牌风格设定。",
-    "category": "ai",
-    "stacks": ["python", "fastapi", "react"],
-    "deliveryMode": "hybrid",
-    "budgetMin": 30000,
-    "budgetMax": 55000,
-    "durationDays": 42,
-    "deadline": "2026-10-18",
+    "title": "交互动效与体验规范",
+    "clientName": "中冶集团",
+    "summary": "交互动效与体验规范，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "vue",
+      "typescript",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 38,
+    "deadline": "2026-03-02",
     "status": "recruiting",
-    "updatedAt": "2026-05-22T13:00:00+08:00",
-    "description": "打造面向营销团队的 AI 内容生成平台，支持文案撰写、配图生成、多平台（公众号 / 小红书 / 短视频）模板与品牌风格设定。需提供内容编辑、版本管理与数据回流分析。",
+    "updatedAt": "2026-05-02T10:00:00+08:00",
+    "description": "中冶集团多条业务线视觉与体验不统一，需要建设交互动效与体验规范，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "文案与配图生成",
-      "多平台内容模板",
-      "品牌风格设定",
-      "内容编辑与版本管理",
-      "数据回流分析",
-      "团队协作与权限"
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
     ],
     "deliverables": [
-      "平台前端源码",
-      "生成服务（Python）",
-      "模型对接文档",
-      "管理后台",
-      "3 个月维护"
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
     ],
-    "publishedAt": "2026-03-21T09:00:00+08:00",
-    "publisher": { "id": "pub-029", "name": "文澜创意", "avatar": "https://i.pravatar.cc/120?img=44", "verified": true, "rating": 4.7, "reviewCount": 12, "publishedCount": 5, "completionRate": 91 }
+    "publishedAt": "2026-05-07T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-029",
+      "name": "中冶集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 32,
+      "publishedCount": 2,
+      "completionRate": 95
+    }
   },
   {
     "id": "task-030",
-    "title": "跨平台笔记应用",
-    "clientName": "墨思笔记",
-    "summary": "支持富文本 / Markdown / 手绘的跨平台笔记 App，含同步、协作与全文搜索。",
-    "category": "mobile",
-    "stacks": ["flutter", "typescript", "nodejs"],
+    "title": "网络安全等保合规建设",
+    "clientName": "京东方科技",
+    "summary": "网络安全等保合规建设，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "智能制造",
     "deliveryMode": "milestone",
     "budgetMin": 28000,
-    "budgetMax": 50000,
-    "durationDays": 46,
-    "deadline": "2026-10-22",
+    "budgetMax": 56000,
+    "durationDays": 42,
+    "deadline": "2026-04-03",
     "status": "recruiting",
-    "updatedAt": "2026-05-21T15:00:00+08:00",
-    "description": "开发一款跨平台笔记应用，支持富文本、Markdown 与手绘批注，提供多端实时同步、团队协作与全文搜索。强调离线可用、增量同步与流畅的编辑体验。",
+    "updatedAt": "2026-06-03T10:00:00+08:00",
+    "description": "京东方科技需要完成网络安全等保合规建设，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
     "requirements": [
-      "富文本 / Markdown / 手绘",
-      "多端实时同步",
-      "团队协作与评论",
-      "全文搜索与标签",
-      "离线可用与增量同步",
-      "端到端加密可选"
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
     ],
     "deliverables": [
-      "App 源码（Flutter）",
-      "同步与协作服务",
-      "桌面 / 移动端适配",
-      "管理后台",
-      "3 个月维护"
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
     ],
-    "publishedAt": "2026-03-18T09:00:00+08:00",
-    "publisher": { "id": "pub-030", "name": "墨思笔记", "avatar": "https://i.pravatar.cc/120?img=63", "verified": true, "rating": 4.8, "reviewCount": 20, "publishedCount": 7, "completionRate": 95 }
+    "publishedAt": "2026-06-08T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-030",
+      "name": "京东方科技",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 33,
+      "publishedCount": 3,
+      "completionRate": 96
+    }
+  },
+  {
+    "id": "task-031",
+    "title": "质量追溯与 SPC 系统",
+    "clientName": "比亚迪供应链",
+    "summary": "质量追溯与 SPC 系统，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "汽车出行",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 46,
+    "deadline": "2026-12-04",
+    "status": "recruiting",
+    "updatedAt": "2026-01-04T10:00:00+08:00",
+    "description": "比亚迪供应链（汽车出行领域）需要一套质量追溯与 SPC 系统，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-09T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-031",
+      "name": "比亚迪供应链",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 4,
+      "publishedCount": 4,
+      "completionRate": 82
+    }
+  },
+  {
+    "id": "task-032",
+    "title": "售后服务与报修 App",
+    "clientName": "上汽集团数字",
+    "summary": "售后服务与报修 App，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "汽车出行",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 50,
+    "deadline": "2026-01-05",
+    "status": "recruiting",
+    "updatedAt": "2026-02-05T10:00:00+08:00",
+    "description": "为上汽集团数字一线作业人员打造售后服务与报修 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-10T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-032",
+      "name": "上汽集团数字",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 5,
+      "publishedCount": 5,
+      "completionRate": 83
+    }
+  },
+  {
+    "id": "task-033",
+    "title": "票据报表 OCR 自动化",
+    "clientName": "中储粮集团",
+    "summary": "票据报表 OCR 自动化，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 54,
+    "deadline": "2026-02-06",
+    "status": "recruiting",
+    "updatedAt": "2026-03-06T10:00:00+08:00",
+    "description": "中储粮集团希望引入 AI 能力建设票据报表 OCR 自动化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-11T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-033",
+      "name": "中储粮集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 6,
+      "publishedCount": 6,
+      "completionRate": 84
+    }
+  },
+  {
+    "id": "task-034",
+    "title": "管理后台通用模板",
+    "clientName": "五矿集团",
+    "summary": "管理后台通用模板，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 14,
+    "deadline": "2026-03-07",
+    "status": "recruiting",
+    "updatedAt": "2026-04-07T10:00:00+08:00",
+    "description": "五矿集团多条业务线视觉与体验不统一，需要建设管理后台通用模板，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-12T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-034",
+      "name": "五矿集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.7,
+      "reviewCount": 7,
+      "publishedCount": 7,
+      "completionRate": 85
+    }
+  },
+  {
+    "id": "task-035",
+    "title": "异地灾备与双活建设",
+    "clientName": "中节能集团",
+    "summary": "异地灾备与双活建设，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nodejs",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 18,
+    "deadline": "2026-04-08",
+    "status": "in-progress",
+    "updatedAt": "2026-05-08T10:00:00+08:00",
+    "description": "中节能集团需要完成异地灾备与双活建设，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-13T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-035",
+      "name": "中节能集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 8,
+      "publishedCount": 8,
+      "completionRate": 86
+    }
+  },
+  {
+    "id": "task-036",
+    "title": "经销商与客户服务门户",
+    "clientName": "中机集团",
+    "summary": "经销商与客户服务门户，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 22,
+    "deadline": "2026-12-09",
+    "status": "recruiting",
+    "updatedAt": "2026-06-09T10:00:00+08:00",
+    "description": "中机集团（智能制造领域）需要一套经销商与客户服务门户，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-14T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-036",
+      "name": "中机集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 9,
+      "publishedCount": 9,
+      "completionRate": 87
+    }
+  },
+  {
+    "id": "task-037",
+    "title": "质量检验移动采集 App",
+    "clientName": "中通物流科技",
+    "summary": "质量检验移动采集 App，面向物流供应链场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "物流供应链",
+    "deliveryMode": "milestone",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 26,
+    "deadline": "2026-01-10",
+    "status": "recruiting",
+    "updatedAt": "2026-01-10T10:00:00+08:00",
+    "description": "为中通物流科技一线作业人员打造质量检验移动采集 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-15T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-037",
+      "name": "中通物流科技",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.4,
+      "reviewCount": 10,
+      "publishedCount": 1,
+      "completionRate": 88
+    }
+  },
+  {
+    "id": "task-038",
+    "title": "质检图像分类模型",
+    "clientName": "中兵工业集团",
+    "summary": "质检图像分类模型，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 30,
+    "deadline": "2026-02-11",
+    "status": "recruiting",
+    "updatedAt": "2026-02-11T10:00:00+08:00",
+    "description": "中兵工业集团希望引入 AI 能力建设质检图像分类模型，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-16T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-038",
+      "name": "中兵工业集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 11,
+      "publishedCount": 2,
+      "completionRate": 89
+    }
+  },
+  {
+    "id": "task-039",
+    "title": "移动端巡检组件库",
+    "clientName": "中铁电气化局",
+    "summary": "移动端巡检组件库，面向轨道交通场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "nextjs"
+    ],
+    "industry": "轨道交通",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 34,
+    "deadline": "2026-03-12",
+    "status": "recruiting",
+    "updatedAt": "2026-03-12T10:00:00+08:00",
+    "description": "中铁电气化局多条业务线视觉与体验不统一，需要建设移动端巡检组件库，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-17T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-039",
+      "name": "中铁电气化局",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 12,
+      "publishedCount": 3,
+      "completionRate": 90
+    }
+  },
+  {
+    "id": "task-040",
+    "title": "物联网设备接入平台",
+    "clientName": "中建三局数字",
+    "summary": "物联网设备接入平台，面向建筑工程场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "nodejs",
+      "other"
+    ],
+    "industry": "建筑工程",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 38,
+    "deadline": "2026-04-13",
+    "status": "recruiting",
+    "updatedAt": "2026-04-13T10:00:00+08:00",
+    "description": "中建三局数字需要完成物联网设备接入平台，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-18T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-040",
+      "name": "中建三局数字",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.6,
+      "reviewCount": 13,
+      "publishedCount": 4,
+      "completionRate": 91
+    }
+  },
+  {
+    "id": "task-041",
+    "title": "ERP 二开与集成平台",
+    "clientName": "中重机械集团",
+    "summary": "ERP 二开与集成平台，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "milestone",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 42,
+    "deadline": "2026-12-14",
+    "status": "recruiting",
+    "updatedAt": "2026-05-14T10:00:00+08:00",
+    "description": "中重机械集团（智能制造领域）需要一套ERP 二开与集成平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-19T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-041",
+      "name": "中重机械集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 14,
+      "publishedCount": 5,
+      "completionRate": 92
+    }
+  },
+  {
+    "id": "task-042",
+    "title": "能源巡检 App",
+    "clientName": "华东重型装备",
+    "summary": "能源巡检 App，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "milestone",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 46,
+    "deadline": "2026-01-15",
+    "status": "recruiting",
+    "updatedAt": "2026-06-15T10:00:00+08:00",
+    "description": "为华东重型装备一线作业人员打造能源巡检 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-20T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-042",
+      "name": "华东重型装备",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 15,
+      "publishedCount": 6,
+      "completionRate": 93
+    }
+  },
+  {
+    "id": "task-043",
+    "title": "声学异常检测模型",
+    "clientName": "中车轨道交通",
+    "summary": "声学异常检测模型，面向轨道交通场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "react"
+    ],
+    "industry": "轨道交通",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 50,
+    "deadline": "2026-02-16",
+    "status": "recruiting",
+    "updatedAt": "2026-01-16T10:00:00+08:00",
+    "description": "中车轨道交通希望引入 AI 能力建设声学异常检测模型，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-21T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-043",
+      "name": "中车轨道交通",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.3,
+      "reviewCount": 16,
+      "publishedCount": 7,
+      "completionRate": 94
+    }
+  },
+  {
+    "id": "task-044",
+    "title": "集团统一设计系统建设",
+    "clientName": "国电投某省公司",
+    "summary": "集团统一设计系统建设，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "vue",
+      "typescript",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 54,
+    "deadline": "2026-03-17",
+    "status": "recruiting",
+    "updatedAt": "2026-02-17T10:00:00+08:00",
+    "description": "国电投某省公司多条业务线视觉与体验不统一，需要建设集团统一设计系统建设，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-22T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-044",
+      "name": "国电投某省公司",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 17,
+      "publishedCount": 8,
+      "completionRate": 95
+    }
+  },
+  {
+    "id": "task-045",
+    "title": "全链路性能优化与压测",
+    "clientName": "中石化炼化分公司",
+    "summary": "全链路性能优化与压测，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nestjs",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 14,
+    "deadline": "2026-04-18",
+    "status": "recruiting",
+    "updatedAt": "2026-03-18T10:00:00+08:00",
+    "description": "中石化炼化分公司需要完成全链路性能优化与压测，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-23T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-045",
+      "name": "中石化炼化分公司",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 18,
+      "publishedCount": 9,
+      "completionRate": 96
+    }
+  },
+  {
+    "id": "task-046",
+    "title": "工业大数据看板",
+    "clientName": "航天科工某研究院",
+    "summary": "工业大数据看板，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 18,
+    "deadline": "2026-12-19",
+    "status": "recruiting",
+    "updatedAt": "2026-04-19T10:00:00+08:00",
+    "description": "航天科工某研究院（航天军工领域）需要一套工业大数据看板，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-24T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-046",
+      "name": "航天科工某研究院",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 19,
+      "publishedCount": 1,
+      "completionRate": 82
+    }
+  },
+  {
+    "id": "task-047",
+    "title": "厂区导航与访客 App",
+    "clientName": "中建数字科技公司",
+    "summary": "厂区导航与访客 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 22,
+    "deadline": "2026-01-20",
+    "status": "recruiting",
+    "updatedAt": "2026-05-20T10:00:00+08:00",
+    "description": "为中建数字科技公司一线作业人员打造厂区导航与访客 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-25T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-047",
+      "name": "中建数字科技公司",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 20,
+      "publishedCount": 2,
+      "completionRate": 83
+    }
+  },
+  {
+    "id": "task-048",
+    "title": "供应链需求预测",
+    "clientName": "宝武钢铁集团",
+    "summary": "供应链需求预测，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "django",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 26,
+    "deadline": "2026-02-21",
+    "status": "recruiting",
+    "updatedAt": "2026-06-21T10:00:00+08:00",
+    "description": "宝武钢铁集团希望引入 AI 能力建设供应链需求预测，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-26T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-048",
+      "name": "宝武钢铁集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 21,
+      "publishedCount": 3,
+      "completionRate": 84
+    }
+  },
+  {
+    "id": "task-049",
+    "title": "工业大屏可视化体系",
+    "clientName": "万华化学集团",
+    "summary": "工业大屏可视化体系，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 30,
+    "deadline": "2026-03-22",
+    "status": "recruiting",
+    "updatedAt": "2026-01-22T10:00:00+08:00",
+    "description": "万华化学集团多条业务线视觉与体验不统一，需要建设工业大屏可视化体系，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-27T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-049",
+      "name": "万华化学集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.8,
+      "reviewCount": 22,
+      "publishedCount": 4,
+      "completionRate": 85
+    }
+  },
+  {
+    "id": "task-050",
+    "title": "API 网关与服务治理",
+    "clientName": "东风汽车制造",
+    "summary": "API 网关与服务治理，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "汽车出行",
+    "deliveryMode": "milestone",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 34,
+    "deadline": "2026-04-23",
+    "status": "recruiting",
+    "updatedAt": "2026-02-23T10:00:00+08:00",
+    "description": "东风汽车制造需要完成API 网关与服务治理，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-01T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-050",
+      "name": "东风汽车制造",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 23,
+      "publishedCount": 5,
+      "completionRate": 86
+    }
+  },
+  {
+    "id": "task-051",
+    "title": "智慧工厂生产指挥中心",
+    "clientName": "三一重工股份",
+    "summary": "智慧工厂生产指挥中心，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 38,
+    "deadline": "2026-12-24",
+    "status": "recruiting",
+    "updatedAt": "2026-03-24T10:00:00+08:00",
+    "description": "三一重工股份（智能制造领域）需要一套智慧工厂生产指挥中心，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-02T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-051",
+      "name": "三一重工股份",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 24,
+      "publishedCount": 6,
+      "completionRate": 87
+    }
+  },
+  {
+    "id": "task-052",
+    "title": "设备巡检与点检 App",
+    "clientName": "中铁建信息中心",
+    "summary": "设备巡检与点检 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 42,
+    "deadline": "2026-01-25",
+    "status": "in-progress",
+    "updatedAt": "2026-04-25T10:00:00+08:00",
+    "description": "为中铁建信息中心一线作业人员打造设备巡检与点检 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-03T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-052",
+      "name": "中铁建信息中心",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 25,
+      "publishedCount": 7,
+      "completionRate": 88
+    }
+  },
+  {
+    "id": "task-053",
+    "title": "产品表面缺陷视觉检测",
+    "clientName": "国家电网某省",
+    "summary": "产品表面缺陷视觉检测，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "milestone",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 46,
+    "deadline": "2026-02-26",
+    "status": "recruiting",
+    "updatedAt": "2026-05-26T10:00:00+08:00",
+    "description": "国家电网某省希望引入 AI 能力建设产品表面缺陷视觉检测，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-04T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-053",
+      "name": "国家电网某省",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 26,
+      "publishedCount": 8,
+      "completionRate": 89
+    }
+  },
+  {
+    "id": "task-054",
+    "title": "数字工厂 UI Kit",
+    "clientName": "中粮集团数字部",
+    "summary": "数字工厂 UI Kit，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "nextjs"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 50,
+    "deadline": "2026-03-27",
+    "status": "recruiting",
+    "updatedAt": "2026-06-27T10:00:00+08:00",
+    "description": "中粮集团数字部多条业务线视觉与体验不统一，需要建设数字工厂 UI Kit，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-05T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-054",
+      "name": "中粮集团数字部",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 27,
+      "publishedCount": 9,
+      "completionRate": 90
+    }
+  },
+  {
+    "id": "task-055",
+    "title": "数据治理与主数据管理",
+    "clientName": "徐工集团",
+    "summary": "数据治理与主数据管理，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nodejs",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 54,
+    "deadline": "2026-04-01",
+    "status": "recruiting",
+    "updatedAt": "2026-01-01T10:00:00+08:00",
+    "description": "徐工集团需要完成数据治理与主数据管理，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-06T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-055",
+      "name": "徐工集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.7,
+      "reviewCount": 28,
+      "publishedCount": 1,
+      "completionRate": 91
+    }
+  },
+  {
+    "id": "task-056",
+    "title": "财务共享服务平台",
+    "clientName": "中船重工",
+    "summary": "财务共享服务平台，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 14,
+    "deadline": "2026-12-02",
+    "status": "recruiting",
+    "updatedAt": "2026-02-02T10:00:00+08:00",
+    "description": "中船重工（航天军工领域）需要一套财务共享服务平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-07T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-056",
+      "name": "中船重工",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 29,
+      "publishedCount": 2,
+      "completionRate": 92
+    }
+  },
+  {
+    "id": "task-057",
+    "title": "现场作业与工单移动端",
+    "clientName": "中核能源",
+    "summary": "现场作业与工单移动端，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 18,
+    "deadline": "2026-01-03",
+    "status": "recruiting",
+    "updatedAt": "2026-03-03T10:00:00+08:00",
+    "description": "为中核能源一线作业人员打造现场作业与工单移动端，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-08T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-057",
+      "name": "中核能源",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 30,
+      "publishedCount": 3,
+      "completionRate": 93
+    }
+  },
+  {
+    "id": "task-058",
+    "title": "设备预测性维护与故障预警",
+    "clientName": "海尔智家",
+    "summary": "设备预测性维护与故障预警，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 22,
+    "deadline": "2026-02-04",
+    "status": "recruiting",
+    "updatedAt": "2026-04-04T10:00:00+08:00",
+    "description": "海尔智家希望引入 AI 能力建设设备预测性维护与故障预警，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-09T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-058",
+      "name": "海尔智家",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.4,
+      "reviewCount": 31,
+      "publishedCount": 4,
+      "completionRate": 94
+    }
+  },
+  {
+    "id": "task-059",
+    "title": "数据中台界面规范",
+    "clientName": "宁德时代",
+    "summary": "数据中台界面规范，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "vue",
+      "typescript",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 26,
+    "deadline": "2026-03-05",
+    "status": "recruiting",
+    "updatedAt": "2026-05-05T10:00:00+08:00",
+    "description": "宁德时代多条业务线视觉与体验不统一，需要建设数据中台界面规范，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-10T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-059",
+      "name": "宁德时代",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 32,
+      "publishedCount": 5,
+      "completionRate": 95
+    }
+  },
+  {
+    "id": "task-060",
+    "title": "云原生迁移与容器化",
+    "clientName": "隆基绿能",
+    "summary": "云原生迁移与容器化，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "nodejs",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 30,
+    "deadline": "2026-04-06",
+    "status": "recruiting",
+    "updatedAt": "2026-06-06T10:00:00+08:00",
+    "description": "隆基绿能需要完成云原生迁移与容器化，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-11T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-060",
+      "name": "隆基绿能",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 33,
+      "publishedCount": 6,
+      "completionRate": 96
+    }
+  },
+  {
+    "id": "task-061",
+    "title": "人力资源共享服务平台",
+    "clientName": "中铝集团",
+    "summary": "人力资源共享服务平台，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 34,
+    "deadline": "2026-12-07",
+    "status": "recruiting",
+    "updatedAt": "2026-01-07T10:00:00+08:00",
+    "description": "中铝集团（钢铁化工领域）需要一套人力资源共享服务平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-12T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-061",
+      "name": "中铝集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.6,
+      "reviewCount": 4,
+      "publishedCount": 7,
+      "completionRate": 82
+    }
+  },
+  {
+    "id": "task-062",
+    "title": "安全隐患随手拍 App",
+    "clientName": "招商局集团",
+    "summary": "安全隐患随手拍 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 38,
+    "deadline": "2026-01-08",
+    "status": "recruiting",
+    "updatedAt": "2026-02-08T10:00:00+08:00",
+    "description": "为招商局集团一线作业人员打造安全隐患随手拍 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-13T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-062",
+      "name": "招商局集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 5,
+      "publishedCount": 8,
+      "completionRate": 83
+    }
+  },
+  {
+    "id": "task-063",
+    "title": "工艺参数智能优化",
+    "clientName": "华润创业",
+    "summary": "工艺参数智能优化，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "react"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 42,
+    "deadline": "2026-02-09",
+    "status": "recruiting",
+    "updatedAt": "2026-03-09T10:00:00+08:00",
+    "description": "华润创业希望引入 AI 能力建设工艺参数智能优化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-14T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-063",
+      "name": "华润创业",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 6,
+      "publishedCount": 9,
+      "completionRate": 84
+    }
+  },
+  {
+    "id": "task-064",
+    "title": "集团品牌 VI 升级",
+    "clientName": "中交建集团",
+    "summary": "集团品牌 VI 升级，面向建筑工程场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "建筑工程",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 46,
+    "deadline": "2026-03-10",
+    "status": "recruiting",
+    "updatedAt": "2026-04-10T10:00:00+08:00",
+    "description": "中交建集团多条业务线视觉与体验不统一，需要建设集团品牌 VI 升级，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-15T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-064",
+      "name": "中交建集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.3,
+      "reviewCount": 7,
+      "publishedCount": 1,
+      "completionRate": 85
+    }
+  },
+  {
+    "id": "task-065",
+    "title": "工业互联网平台搭建",
+    "clientName": "中电科数字",
+    "summary": "工业互联网平台搭建，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nestjs",
+      "other"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 50,
+    "deadline": "2026-04-11",
+    "status": "recruiting",
+    "updatedAt": "2026-05-11T10:00:00+08:00",
+    "description": "中电科数字需要完成工业互联网平台搭建，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-16T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-065",
+      "name": "中电科数字",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 8,
+      "publishedCount": 2,
+      "completionRate": 86
+    }
+  },
+  {
+    "id": "task-066",
+    "title": "招标与合同管理平台",
+    "clientName": "中航工业",
+    "summary": "招标与合同管理平台，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 54,
+    "deadline": "2026-12-12",
+    "status": "recruiting",
+    "updatedAt": "2026-06-12T10:00:00+08:00",
+    "description": "中航工业（航天军工领域）需要一套招标与合同管理平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-17T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-066",
+      "name": "中航工业",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 9,
+      "publishedCount": 3,
+      "completionRate": 87
+    }
+  },
+  {
+    "id": "task-067",
+    "title": "移动办公与审批 App",
+    "clientName": "中国电信政企",
+    "summary": "移动办公与审批 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 14,
+    "deadline": "2026-01-13",
+    "status": "recruiting",
+    "updatedAt": "2026-01-13T10:00:00+08:00",
+    "description": "为中国电信政企一线作业人员打造移动办公与审批 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-18T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-067",
+      "name": "中国电信政企",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 10,
+      "publishedCount": 4,
+      "completionRate": 88
+    }
+  },
+  {
+    "id": "task-068",
+    "title": "能耗预测与排产优化",
+    "clientName": "联通数科",
+    "summary": "能耗预测与排产优化，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "django",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 18,
+    "deadline": "2026-02-14",
+    "status": "recruiting",
+    "updatedAt": "2026-02-14T10:00:00+08:00",
+    "description": "联通数科希望引入 AI 能力建设能耗预测与排产优化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-19T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-068",
+      "name": "联通数科",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 11,
+      "publishedCount": 5,
+      "completionRate": 89
+    }
+  },
+  {
+    "id": "task-069",
+    "title": "交互动效与体验规范",
+    "clientName": "中冶集团",
+    "summary": "交互动效与体验规范，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "nextjs"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 22,
+    "deadline": "2026-03-15",
+    "status": "in-progress",
+    "updatedAt": "2026-03-15T10:00:00+08:00",
+    "description": "中冶集团多条业务线视觉与体验不统一，需要建设交互动效与体验规范，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-20T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-069",
+      "name": "中冶集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 12,
+      "publishedCount": 6,
+      "completionRate": 90
+    }
+  },
+  {
+    "id": "task-070",
+    "title": "集团数据中台建设",
+    "clientName": "京东方科技",
+    "summary": "集团数据中台建设，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 26,
+    "deadline": "2026-04-16",
+    "status": "recruiting",
+    "updatedAt": "2026-04-16T10:00:00+08:00",
+    "description": "京东方科技需要完成集团数据中台建设，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-21T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-070",
+      "name": "京东方科技",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.8,
+      "reviewCount": 13,
+      "publishedCount": 7,
+      "completionRate": 91
+    }
+  },
+  {
+    "id": "task-071",
+    "title": "数据资产管理平台",
+    "clientName": "比亚迪供应链",
+    "summary": "数据资产管理平台，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "汽车出行",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 30,
+    "deadline": "2026-12-17",
+    "status": "recruiting",
+    "updatedAt": "2026-05-17T10:00:00+08:00",
+    "description": "比亚迪供应链（汽车出行领域）需要一套数据资产管理平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-22T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-071",
+      "name": "比亚迪供应链",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 14,
+      "publishedCount": 8,
+      "completionRate": 92
+    }
+  },
+  {
+    "id": "task-072",
+    "title": "物流与仓储调度 App",
+    "clientName": "上汽集团数字",
+    "summary": "物流与仓储调度 App，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "汽车出行",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 34,
+    "deadline": "2026-01-18",
+    "status": "recruiting",
+    "updatedAt": "2026-06-18T10:00:00+08:00",
+    "description": "为上汽集团数字一线作业人员打造物流与仓储调度 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-23T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-072",
+      "name": "上汽集团数字",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 15,
+      "publishedCount": 9,
+      "completionRate": 93
+    }
+  },
+  {
+    "id": "task-073",
+    "title": "作业现场安全行为识别",
+    "clientName": "中储粮集团",
+    "summary": "作业现场安全行为识别，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 38,
+    "deadline": "2026-02-19",
+    "status": "recruiting",
+    "updatedAt": "2026-01-19T10:00:00+08:00",
+    "description": "中储粮集团希望引入 AI 能力建设作业现场安全行为识别，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-24T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-073",
+      "name": "中储粮集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 16,
+      "publishedCount": 1,
+      "completionRate": 94
+    }
+  },
+  {
+    "id": "task-074",
+    "title": "管理后台通用模板",
+    "clientName": "五矿集团",
+    "summary": "管理后台通用模板，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "vue",
+      "typescript",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 42,
+    "deadline": "2026-03-20",
+    "status": "recruiting",
+    "updatedAt": "2026-02-20T10:00:00+08:00",
+    "description": "五矿集团多条业务线视觉与体验不统一，需要建设管理后台通用模板，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-25T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-074",
+      "name": "五矿集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 17,
+      "publishedCount": 2,
+      "completionRate": 95
+    }
+  },
+  {
+    "id": "task-075",
+    "title": "DevOps 与 CI/CD 流水线",
+    "clientName": "中节能集团",
+    "summary": "DevOps 与 CI/CD 流水线，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nodejs",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 46,
+    "deadline": "2026-04-21",
+    "status": "recruiting",
+    "updatedAt": "2026-03-21T10:00:00+08:00",
+    "description": "中节能集团需要完成DevOps 与 CI/CD 流水线，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-26T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-075",
+      "name": "中节能集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 18,
+      "publishedCount": 3,
+      "completionRate": 96
+    }
+  },
+  {
+    "id": "task-076",
+    "title": "产学研协同平台",
+    "clientName": "中机集团",
+    "summary": "产学研协同平台，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 50,
+    "deadline": "2026-12-22",
+    "status": "recruiting",
+    "updatedAt": "2026-04-22T10:00:00+08:00",
+    "description": "中机集团（智能制造领域）需要一套产学研协同平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-27T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-076",
+      "name": "中机集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.7,
+      "reviewCount": 19,
+      "publishedCount": 4,
+      "completionRate": 82
+    }
+  },
+  {
+    "id": "task-077",
+    "title": "车间安灯与看板移动端",
+    "clientName": "中通物流科技",
+    "summary": "车间安灯与看板移动端，面向物流供应链场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "物流供应链",
+    "deliveryMode": "milestone",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 54,
+    "deadline": "2026-01-23",
+    "status": "recruiting",
+    "updatedAt": "2026-05-23T10:00:00+08:00",
+    "description": "为中通物流科技一线作业人员打造车间安灯与看板移动端，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-01T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-077",
+      "name": "中通物流科技",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 20,
+      "publishedCount": 5,
+      "completionRate": 83
+    }
+  },
+  {
+    "id": "task-078",
+    "title": "智能排产与调度优化",
+    "clientName": "中兵工业集团",
+    "summary": "智能排产与调度优化，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 14,
+    "deadline": "2026-02-24",
+    "status": "recruiting",
+    "updatedAt": "2026-06-24T10:00:00+08:00",
+    "description": "中兵工业集团希望引入 AI 能力建设智能排产与调度优化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-02T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-078",
+      "name": "中兵工业集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 21,
+      "publishedCount": 6,
+      "completionRate": 84
+    }
+  },
+  {
+    "id": "task-079",
+    "title": "移动端巡检组件库",
+    "clientName": "中铁电气化局",
+    "summary": "移动端巡检组件库，面向轨道交通场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "轨道交通",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 18,
+    "deadline": "2026-03-25",
+    "status": "recruiting",
+    "updatedAt": "2026-01-25T10:00:00+08:00",
+    "description": "中铁电气化局多条业务线视觉与体验不统一，需要建设移动端巡检组件库，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-03T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-079",
+      "name": "中铁电气化局",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.4,
+      "reviewCount": 22,
+      "publishedCount": 7,
+      "completionRate": 85
+    }
+  },
+  {
+    "id": "task-080",
+    "title": "微服务架构改造",
+    "clientName": "中建三局数字",
+    "summary": "微服务架构改造，面向建筑工程场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "nodejs",
+      "other"
+    ],
+    "industry": "建筑工程",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 22,
+    "deadline": "2026-04-26",
+    "status": "recruiting",
+    "updatedAt": "2026-02-26T10:00:00+08:00",
+    "description": "中建三局数字需要完成微服务架构改造，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-04T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-080",
+      "name": "中建三局数字",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 23,
+      "publishedCount": 8,
+      "completionRate": 86
+    }
+  },
+  {
+    "id": "task-081",
+    "title": "集团数字化门户与统一办公平台",
+    "clientName": "中重机械集团",
+    "summary": "集团数字化门户与统一办公平台，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 26,
+    "deadline": "2026-12-27",
+    "status": "recruiting",
+    "updatedAt": "2026-03-27T10:00:00+08:00",
+    "description": "中重机械集团（智能制造领域）需要一套集团数字化门户与统一办公平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-05T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-081",
+      "name": "中重机械集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 24,
+      "publishedCount": 9,
+      "completionRate": 87
+    }
+  },
+  {
+    "id": "task-082",
+    "title": "售后服务与报修 App",
+    "clientName": "华东重型装备",
+    "summary": "售后服务与报修 App，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 30,
+    "deadline": "2026-01-01",
+    "status": "recruiting",
+    "updatedAt": "2026-04-01T10:00:00+08:00",
+    "description": "为华东重型装备一线作业人员打造售后服务与报修 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-06T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-082",
+      "name": "华东重型装备",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.6,
+      "reviewCount": 25,
+      "publishedCount": 1,
+      "completionRate": 88
+    }
+  },
+  {
+    "id": "task-083",
+    "title": "票据报表 OCR 自动化",
+    "clientName": "中车轨道交通",
+    "summary": "票据报表 OCR 自动化，面向轨道交通场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "react"
+    ],
+    "industry": "轨道交通",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 34,
+    "deadline": "2026-02-02",
+    "status": "recruiting",
+    "updatedAt": "2026-05-02T10:00:00+08:00",
+    "description": "中车轨道交通希望引入 AI 能力建设票据报表 OCR 自动化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-07T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-083",
+      "name": "中车轨道交通",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 26,
+      "publishedCount": 2,
+      "completionRate": 89
+    }
+  },
+  {
+    "id": "task-084",
+    "title": "集团统一设计系统建设",
+    "clientName": "国电投某省公司",
+    "summary": "集团统一设计系统建设，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "nextjs"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 38,
+    "deadline": "2026-03-03",
+    "status": "recruiting",
+    "updatedAt": "2026-06-03T10:00:00+08:00",
+    "description": "国电投某省公司多条业务线视觉与体验不统一，需要建设集团统一设计系统建设，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-08T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-084",
+      "name": "国电投某省公司",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 27,
+      "publishedCount": 3,
+      "completionRate": 90
+    }
+  },
+  {
+    "id": "task-085",
+    "title": "数据库国产化迁移",
+    "clientName": "中石化炼化分公司",
+    "summary": "数据库国产化迁移，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nestjs",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 42,
+    "deadline": "2026-04-04",
+    "status": "recruiting",
+    "updatedAt": "2026-01-04T10:00:00+08:00",
+    "description": "中石化炼化分公司需要完成数据库国产化迁移，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-09T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-085",
+      "name": "中石化炼化分公司",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.3,
+      "reviewCount": 28,
+      "publishedCount": 4,
+      "completionRate": 91
+    }
+  },
+  {
+    "id": "task-086",
+    "title": "智能制造执行系统(MES)门户",
+    "clientName": "航天科工某研究院",
+    "summary": "智能制造执行系统(MES)门户，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 46,
+    "deadline": "2026-12-05",
+    "status": "in-progress",
+    "updatedAt": "2026-02-05T10:00:00+08:00",
+    "description": "航天科工某研究院（航天军工领域）需要一套智能制造执行系统(MES)门户，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-10T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-086",
+      "name": "航天科工某研究院",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 29,
+      "publishedCount": 5,
+      "completionRate": 92
+    }
+  },
+  {
+    "id": "task-087",
+    "title": "质量检验移动采集 App",
+    "clientName": "中建数字科技公司",
+    "summary": "质量检验移动采集 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 50,
+    "deadline": "2026-01-06",
+    "status": "recruiting",
+    "updatedAt": "2026-03-06T10:00:00+08:00",
+    "description": "为中建数字科技公司一线作业人员打造质量检验移动采集 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-11T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-087",
+      "name": "中建数字科技公司",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 30,
+      "publishedCount": 6,
+      "completionRate": 93
+    }
+  },
+  {
+    "id": "task-088",
+    "title": "质检图像分类模型",
+    "clientName": "宝武钢铁集团",
+    "summary": "质检图像分类模型，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "django",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 54,
+    "deadline": "2026-02-07",
+    "status": "recruiting",
+    "updatedAt": "2026-04-07T10:00:00+08:00",
+    "description": "宝武钢铁集团希望引入 AI 能力建设质检图像分类模型，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-12T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-088",
+      "name": "宝武钢铁集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 31,
+      "publishedCount": 7,
+      "completionRate": 94
+    }
+  },
+  {
+    "id": "task-089",
+    "title": "工业大屏可视化体系",
+    "clientName": "万华化学集团",
+    "summary": "工业大屏可视化体系，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "vue",
+      "typescript",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 14,
+    "deadline": "2026-03-08",
+    "status": "recruiting",
+    "updatedAt": "2026-05-08T10:00:00+08:00",
+    "description": "万华化学集团多条业务线视觉与体验不统一，需要建设工业大屏可视化体系，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-13T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-089",
+      "name": "万华化学集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 32,
+      "publishedCount": 8,
+      "completionRate": 95
+    }
+  },
+  {
+    "id": "task-090",
+    "title": "网络安全等保合规建设",
+    "clientName": "东风汽车制造",
+    "summary": "网络安全等保合规建设，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "汽车出行",
+    "deliveryMode": "milestone",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 18,
+    "deadline": "2026-04-09",
+    "status": "recruiting",
+    "updatedAt": "2026-06-09T10:00:00+08:00",
+    "description": "东风汽车制造需要完成网络安全等保合规建设，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-14T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-090",
+      "name": "东风汽车制造",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 33,
+      "publishedCount": 9,
+      "completionRate": 96
+    }
+  },
+  {
+    "id": "task-091",
+    "title": "供应链协同与采购平台",
+    "clientName": "三一重工股份",
+    "summary": "供应链协同与采购平台，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 22,
+    "deadline": "2026-12-10",
+    "status": "recruiting",
+    "updatedAt": "2026-01-10T10:00:00+08:00",
+    "description": "三一重工股份（智能制造领域）需要一套供应链协同与采购平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-15T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-091",
+      "name": "三一重工股份",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.8,
+      "reviewCount": 4,
+      "publishedCount": 1,
+      "completionRate": 82
+    }
+  },
+  {
+    "id": "task-092",
+    "title": "能源巡检 App",
+    "clientName": "中铁建信息中心",
+    "summary": "能源巡检 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 26,
+    "deadline": "2026-01-11",
+    "status": "recruiting",
+    "updatedAt": "2026-02-11T10:00:00+08:00",
+    "description": "为中铁建信息中心一线作业人员打造能源巡检 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-16T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-092",
+      "name": "中铁建信息中心",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 5,
+      "publishedCount": 2,
+      "completionRate": 83
+    }
+  },
+  {
+    "id": "task-093",
+    "title": "声学异常检测模型",
+    "clientName": "国家电网某省",
+    "summary": "声学异常检测模型，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 30,
+    "deadline": "2026-02-12",
+    "status": "recruiting",
+    "updatedAt": "2026-03-12T10:00:00+08:00",
+    "description": "国家电网某省希望引入 AI 能力建设声学异常检测模型，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-17T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-093",
+      "name": "国家电网某省",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 6,
+      "publishedCount": 3,
+      "completionRate": 84
+    }
+  },
+  {
+    "id": "task-094",
+    "title": "数字工厂 UI Kit",
+    "clientName": "中粮集团数字部",
+    "summary": "数字工厂 UI Kit，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 34,
+    "deadline": "2026-03-13",
+    "status": "recruiting",
+    "updatedAt": "2026-04-13T10:00:00+08:00",
+    "description": "中粮集团数字部多条业务线视觉与体验不统一，需要建设数字工厂 UI Kit，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-18T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-094",
+      "name": "中粮集团数字部",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 7,
+      "publishedCount": 4,
+      "completionRate": 85
+    }
+  },
+  {
+    "id": "task-095",
+    "title": "异地灾备与双活建设",
+    "clientName": "徐工集团",
+    "summary": "异地灾备与双活建设，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nodejs",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 38,
+    "deadline": "2026-04-14",
+    "status": "recruiting",
+    "updatedAt": "2026-05-14T10:00:00+08:00",
+    "description": "徐工集团需要完成异地灾备与双活建设，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-19T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-095",
+      "name": "徐工集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 8,
+      "publishedCount": 5,
+      "completionRate": 86
+    }
+  },
+  {
+    "id": "task-096",
+    "title": "设备资产运维管理系统",
+    "clientName": "中船重工",
+    "summary": "设备资产运维管理系统，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 42,
+    "deadline": "2026-12-15",
+    "status": "recruiting",
+    "updatedAt": "2026-06-15T10:00:00+08:00",
+    "description": "中船重工（航天军工领域）需要一套设备资产运维管理系统，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-20T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-096",
+      "name": "中船重工",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 9,
+      "publishedCount": 6,
+      "completionRate": 87
+    }
+  },
+  {
+    "id": "task-097",
+    "title": "厂区导航与访客 App",
+    "clientName": "中核能源",
+    "summary": "厂区导航与访客 App，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "milestone",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 46,
+    "deadline": "2026-01-16",
+    "status": "recruiting",
+    "updatedAt": "2026-01-16T10:00:00+08:00",
+    "description": "为中核能源一线作业人员打造厂区导航与访客 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-21T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-097",
+      "name": "中核能源",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.7,
+      "reviewCount": 10,
+      "publishedCount": 7,
+      "completionRate": 88
+    }
+  },
+  {
+    "id": "task-098",
+    "title": "供应链需求预测",
+    "clientName": "海尔智家",
+    "summary": "供应链需求预测，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "milestone",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 50,
+    "deadline": "2026-02-17",
+    "status": "recruiting",
+    "updatedAt": "2026-02-17T10:00:00+08:00",
+    "description": "海尔智家希望引入 AI 能力建设供应链需求预测，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-22T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-098",
+      "name": "海尔智家",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 11,
+      "publishedCount": 8,
+      "completionRate": 89
+    }
+  },
+  {
+    "id": "task-099",
+    "title": "数据中台界面规范",
+    "clientName": "宁德时代",
+    "summary": "数据中台界面规范，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "nextjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 54,
+    "deadline": "2026-03-18",
+    "status": "recruiting",
+    "updatedAt": "2026-03-18T10:00:00+08:00",
+    "description": "宁德时代多条业务线视觉与体验不统一，需要建设数据中台界面规范，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-23T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-099",
+      "name": "宁德时代",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 12,
+      "publishedCount": 9,
+      "completionRate": 90
+    }
+  },
+  {
+    "id": "task-100",
+    "title": "物联网设备接入平台",
+    "clientName": "隆基绿能",
+    "summary": "物联网设备接入平台，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "nodejs",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 14,
+    "deadline": "2026-04-19",
+    "status": "recruiting",
+    "updatedAt": "2026-04-19T10:00:00+08:00",
+    "description": "隆基绿能需要完成物联网设备接入平台，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-24T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-100",
+      "name": "隆基绿能",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.4,
+      "reviewCount": 13,
+      "publishedCount": 1,
+      "completionRate": 91
+    }
+  },
+  {
+    "id": "task-101",
+    "title": "能源管理与碳排放监测平台",
+    "clientName": "中铝集团",
+    "summary": "能源管理与碳排放监测平台，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 18,
+    "deadline": "2026-12-20",
+    "status": "recruiting",
+    "updatedAt": "2026-05-20T10:00:00+08:00",
+    "description": "中铝集团（钢铁化工领域）需要一套能源管理与碳排放监测平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-25T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-101",
+      "name": "中铝集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 14,
+      "publishedCount": 2,
+      "completionRate": 92
+    }
+  },
+  {
+    "id": "task-102",
+    "title": "设备巡检与点检 App",
+    "clientName": "招商局集团",
+    "summary": "设备巡检与点检 App，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 22,
+    "deadline": "2026-01-21",
+    "status": "recruiting",
+    "updatedAt": "2026-06-21T10:00:00+08:00",
+    "description": "为招商局集团一线作业人员打造设备巡检与点检 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-26T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-102",
+      "name": "招商局集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 15,
+      "publishedCount": 3,
+      "completionRate": 93
+    }
+  },
+  {
+    "id": "task-103",
+    "title": "产品表面缺陷视觉检测",
+    "clientName": "华润创业",
+    "summary": "产品表面缺陷视觉检测，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "react"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 26,
+    "deadline": "2026-02-22",
+    "status": "in-progress",
+    "updatedAt": "2026-01-22T10:00:00+08:00",
+    "description": "华润创业希望引入 AI 能力建设产品表面缺陷视觉检测，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-27T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-103",
+      "name": "华润创业",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.6,
+      "reviewCount": 16,
+      "publishedCount": 4,
+      "completionRate": 94
+    }
+  },
+  {
+    "id": "task-104",
+    "title": "集团品牌 VI 升级",
+    "clientName": "中交建集团",
+    "summary": "集团品牌 VI 升级，面向建筑工程场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "vue",
+      "typescript",
+      "other"
+    ],
+    "industry": "建筑工程",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 30,
+    "deadline": "2026-03-23",
+    "status": "recruiting",
+    "updatedAt": "2026-02-23T10:00:00+08:00",
+    "description": "中交建集团多条业务线视觉与体验不统一，需要建设集团品牌 VI 升级，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-01T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-104",
+      "name": "中交建集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 17,
+      "publishedCount": 5,
+      "completionRate": 95
+    }
+  },
+  {
+    "id": "task-105",
+    "title": "全链路性能优化与压测",
+    "clientName": "中电科数字",
+    "summary": "全链路性能优化与压测，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nestjs",
+      "other"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 34,
+    "deadline": "2026-04-24",
+    "status": "recruiting",
+    "updatedAt": "2026-03-24T10:00:00+08:00",
+    "description": "中电科数字需要完成全链路性能优化与压测，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-02T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-105",
+      "name": "中电科数字",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 18,
+      "publishedCount": 6,
+      "completionRate": 96
+    }
+  },
+  {
+    "id": "task-106",
+    "title": "安全生产与环保监管平台",
+    "clientName": "中航工业",
+    "summary": "安全生产与环保监管平台，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 38,
+    "deadline": "2026-12-25",
+    "status": "recruiting",
+    "updatedAt": "2026-04-25T10:00:00+08:00",
+    "description": "中航工业（航天军工领域）需要一套安全生产与环保监管平台，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-03T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-106",
+      "name": "中航工业",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.3,
+      "reviewCount": 19,
+      "publishedCount": 7,
+      "completionRate": 82
+    }
+  },
+  {
+    "id": "task-107",
+    "title": "现场作业与工单移动端",
+    "clientName": "中国电信政企",
+    "summary": "现场作业与工单移动端，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 42,
+    "deadline": "2026-01-26",
+    "status": "recruiting",
+    "updatedAt": "2026-05-26T10:00:00+08:00",
+    "description": "为中国电信政企一线作业人员打造现场作业与工单移动端，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-04T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-107",
+      "name": "中国电信政企",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 20,
+      "publishedCount": 8,
+      "completionRate": 83
+    }
+  },
+  {
+    "id": "task-108",
+    "title": "设备预测性维护与故障预警",
+    "clientName": "联通数科",
+    "summary": "设备预测性维护与故障预警，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "django",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 46,
+    "deadline": "2026-02-27",
+    "status": "recruiting",
+    "updatedAt": "2026-06-27T10:00:00+08:00",
+    "description": "联通数科希望引入 AI 能力建设设备预测性维护与故障预警，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-05T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-108",
+      "name": "联通数科",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 21,
+      "publishedCount": 9,
+      "completionRate": 84
+    }
+  },
+  {
+    "id": "task-109",
+    "title": "交互动效与体验规范",
+    "clientName": "中冶集团",
+    "summary": "交互动效与体验规范，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 8000,
+    "budgetMax": 16000,
+    "durationDays": 50,
+    "deadline": "2026-03-01",
+    "status": "recruiting",
+    "updatedAt": "2026-01-01T10:00:00+08:00",
+    "description": "中冶集团多条业务线视觉与体验不统一，需要建设交互动效与体验规范，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-06T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-109",
+      "name": "中冶集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 22,
+      "publishedCount": 1,
+      "completionRate": 85
+    }
+  },
+  {
+    "id": "task-110",
+    "title": "API 网关与服务治理",
+    "clientName": "京东方科技",
+    "summary": "API 网关与服务治理，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "milestone",
+    "budgetMin": 12000,
+    "budgetMax": 24000,
+    "durationDays": 54,
+    "deadline": "2026-04-02",
+    "status": "recruiting",
+    "updatedAt": "2026-02-02T10:00:00+08:00",
+    "description": "京东方科技需要完成API 网关与服务治理，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-07T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-110",
+      "name": "京东方科技",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 23,
+      "publishedCount": 2,
+      "completionRate": 86
+    }
+  },
+  {
+    "id": "task-111",
+    "title": "质量追溯与 SPC 系统",
+    "clientName": "比亚迪供应链",
+    "summary": "质量追溯与 SPC 系统，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "汽车出行",
+    "deliveryMode": "hybrid",
+    "budgetMin": 16000,
+    "budgetMax": 32000,
+    "durationDays": 14,
+    "deadline": "2026-12-03",
+    "status": "recruiting",
+    "updatedAt": "2026-03-03T10:00:00+08:00",
+    "description": "比亚迪供应链（汽车出行领域）需要一套质量追溯与 SPC 系统，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-08T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-111",
+      "name": "比亚迪供应链",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.7,
+      "reviewCount": 24,
+      "publishedCount": 3,
+      "completionRate": 87
+    }
+  },
+  {
+    "id": "task-112",
+    "title": "安全隐患随手拍 App",
+    "clientName": "上汽集团数字",
+    "summary": "安全隐患随手拍 App，面向汽车出行场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "汽车出行",
+    "deliveryMode": "hourly",
+    "budgetMin": 20000,
+    "budgetMax": 40000,
+    "durationDays": 18,
+    "deadline": "2026-01-04",
+    "status": "recruiting",
+    "updatedAt": "2026-04-04T10:00:00+08:00",
+    "description": "为上汽集团数字一线作业人员打造安全隐患随手拍 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-09T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-112",
+      "name": "上汽集团数字",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.8,
+      "reviewCount": 25,
+      "publishedCount": 4,
+      "completionRate": 88
+    }
+  },
+  {
+    "id": "task-113",
+    "title": "工艺参数智能优化",
+    "clientName": "中储粮集团",
+    "summary": "工艺参数智能优化，面向国企数字化场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "fastapi",
+      "other"
+    ],
+    "industry": "国企数字化",
+    "deliveryMode": "milestone",
+    "budgetMin": 24000,
+    "budgetMax": 48000,
+    "durationDays": 22,
+    "deadline": "2026-02-05",
+    "status": "recruiting",
+    "updatedAt": "2026-05-05T10:00:00+08:00",
+    "description": "中储粮集团希望引入 AI 能力建设工艺参数智能优化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-10T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-113",
+      "name": "中储粮集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 26,
+      "publishedCount": 5,
+      "completionRate": 89
+    }
+  },
+  {
+    "id": "task-114",
+    "title": "管理后台通用模板",
+    "clientName": "五矿集团",
+    "summary": "管理后台通用模板，面向钢铁化工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "react",
+      "typescript",
+      "nextjs"
+    ],
+    "industry": "钢铁化工",
+    "deliveryMode": "milestone",
+    "budgetMin": 28000,
+    "budgetMax": 56000,
+    "durationDays": 26,
+    "deadline": "2026-03-06",
+    "status": "recruiting",
+    "updatedAt": "2026-06-06T10:00:00+08:00",
+    "description": "五矿集团多条业务线视觉与体验不统一，需要建设管理后台通用模板，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-11T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-114",
+      "name": "五矿集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.4,
+      "reviewCount": 27,
+      "publishedCount": 6,
+      "completionRate": 90
+    }
+  },
+  {
+    "id": "task-115",
+    "title": "数据治理与主数据管理",
+    "clientName": "中节能集团",
+    "summary": "数据治理与主数据管理，面向能源电力场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "go",
+      "nodejs",
+      "other"
+    ],
+    "industry": "能源电力",
+    "deliveryMode": "hybrid",
+    "budgetMin": 32000,
+    "budgetMax": 40000,
+    "durationDays": 30,
+    "deadline": "2026-04-07",
+    "status": "recruiting",
+    "updatedAt": "2026-01-07T10:00:00+08:00",
+    "description": "中节能集团需要完成数据治理与主数据管理，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出"
+    ],
+    "deliverables": [
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本"
+    ],
+    "publishedAt": "2026-01-12T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-115",
+      "name": "中节能集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.5,
+      "reviewCount": 28,
+      "publishedCount": 7,
+      "completionRate": 91
+    }
+  },
+  {
+    "id": "task-116",
+    "title": "经销商与客户服务门户",
+    "clientName": "中机集团",
+    "summary": "经销商与客户服务门户，面向智能制造场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "web",
+    "stacks": [
+      "vue",
+      "typescript",
+      "nestjs"
+    ],
+    "industry": "智能制造",
+    "deliveryMode": "hourly",
+    "budgetMin": 36000,
+    "budgetMax": 48000,
+    "durationDays": 34,
+    "deadline": "2026-12-08",
+    "status": "recruiting",
+    "updatedAt": "2026-02-08T10:00:00+08:00",
+    "description": "中机集团（智能制造领域）需要一套经销商与客户服务门户，支撑集团一体化数字运营。系统需打通生产、设备、供应链与经营数据，满足多组织、多角色的协同需求，并在安全合规、信创适配与高可用上达到央企标准。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕"
+    ],
+    "deliverables": [
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册"
+    ],
+    "publishedAt": "2026-02-13T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-116",
+      "name": "中机集团",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.5,
+      "reviewCount": 29,
+      "publishedCount": 8,
+      "completionRate": 92
+    }
+  },
+  {
+    "id": "task-117",
+    "title": "移动办公与审批 App",
+    "clientName": "中通物流科技",
+    "summary": "移动办公与审批 App，面向物流供应链场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "mobile",
+    "stacks": [
+      "react",
+      "typescript",
+      "other"
+    ],
+    "industry": "物流供应链",
+    "deliveryMode": "milestone",
+    "budgetMin": 40000,
+    "budgetMax": 56000,
+    "durationDays": 38,
+    "deadline": "2026-01-09",
+    "status": "recruiting",
+    "updatedAt": "2026-03-09T10:00:00+08:00",
+    "description": "为中通物流科技一线作业人员打造移动办公与审批 App，适配工厂/工地/外勤等复杂现场环境，支持离线作业、扫码识别与实时回传，提升作业效率与数据采集准确性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力"
+    ],
+    "deliverables": [
+      "接口文档与集成示例",
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例"
+    ],
+    "publishedAt": "2026-03-14T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-117",
+      "name": "中通物流科技",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.6,
+      "reviewCount": 30,
+      "publishedCount": 9,
+      "completionRate": 93
+    }
+  },
+  {
+    "id": "task-118",
+    "title": "能耗预测与排产优化",
+    "clientName": "中兵工业集团",
+    "summary": "能耗预测与排产优化，面向航天军工场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "ai",
+    "stacks": [
+      "python",
+      "go",
+      "other"
+    ],
+    "industry": "航天军工",
+    "deliveryMode": "milestone",
+    "budgetMin": 44000,
+    "budgetMax": 64000,
+    "durationDays": 42,
+    "deadline": "2026-02-10",
+    "status": "recruiting",
+    "updatedAt": "2026-04-10T10:00:00+08:00",
+    "description": "中兵工业集团希望引入 AI 能力建设能耗预测与排产优化，结合多年积累的工业数据与现场视频，实现自动识别、预警与优化决策，降低人工成本、提升良率与安全性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）",
+      "与 ERP / MES / OA 等系统打通",
+      "可视化大屏与报表导出",
+      "性能达标，支持万人级并发"
+    ],
+    "deliverables": [
+      "测试报告与压测报告",
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告"
+    ],
+    "publishedAt": "2026-04-15T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-118",
+      "name": "中兵工业集团",
+      "avatar": "",
+      "verified": false,
+      "rating": 4.7,
+      "reviewCount": 31,
+      "publishedCount": 1,
+      "completionRate": 94
+    }
+  },
+  {
+    "id": "task-119",
+    "title": "移动端巡检组件库",
+    "clientName": "中铁电气化局",
+    "summary": "移动端巡检组件库，面向轨道交通场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "design-system",
+    "stacks": [
+      "vue",
+      "typescript",
+      "other"
+    ],
+    "industry": "轨道交通",
+    "deliveryMode": "hybrid",
+    "budgetMin": 48000,
+    "budgetMax": 72000,
+    "durationDays": 46,
+    "deadline": "2026-03-11",
+    "status": "recruiting",
+    "updatedAt": "2026-05-11T10:00:00+08:00",
+    "description": "中铁电气化局多条业务线视觉与体验不统一，需要建设移动端巡检组件库，沉淀设计令牌、基础组件与大屏/移动端规范，提升多团队研发效率与品牌一致性。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离",
+      "支持移动端与离线作业",
+      "完善的权限审计与操作留痕",
+      "信创/国产化适配（操作系统、数据库、CPU）"
+    ],
+    "deliverables": [
+      "管理后台与数据看板",
+      "前后端源码与数据库脚本",
+      "接口文档与集成示例",
+      "管理后台与数据看板"
+    ],
+    "publishedAt": "2026-05-16T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-119",
+      "name": "中铁电气化局",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.8,
+      "reviewCount": 32,
+      "publishedCount": 2,
+      "completionRate": 95
+    }
+  },
+  {
+    "id": "task-120",
+    "title": "云原生迁移与容器化",
+    "clientName": "中建三局数字",
+    "summary": "云原生迁移与容器化，面向建筑工程场景，满足集团一体化数字运营与安全合规要求。",
+    "category": "other",
+    "stacks": [
+      "python",
+      "nodejs",
+      "other"
+    ],
+    "industry": "建筑工程",
+    "deliveryMode": "hourly",
+    "budgetMin": 52000,
+    "budgetMax": 80000,
+    "durationDays": 50,
+    "deadline": "2026-04-12",
+    "status": "in-progress",
+    "updatedAt": "2026-06-12T10:00:00+08:00",
+    "description": "中建三局数字需要完成云原生迁移与容器化，提升 IT 基础设施的稳定性、安全性与交付效率，满足国资监管与等保/信创要求，为业务持续创新提供可靠底座。项目需兼顾稳定性、可扩展性与国产化适配，交付内容含设计、开发、测试、上线与运维支持。",
+    "requirements": [
+      "性能达标，支持万人级并发",
+      "高可用部署，支持双活 / 灾备",
+      "等保三级 / 数据安全合规",
+      "可扩展的开放 API 与集成能力",
+      "多组织、多角色权限与数据隔离"
+    ],
+    "deliverables": [
+      "N 个月免费维护与培训",
+      "部署文档与运维手册",
+      "测试报告与压测报告",
+      "N 个月免费维护与培训"
+    ],
+    "publishedAt": "2026-06-17T09:00:00+08:00",
+    "publisher": {
+      "id": "pub-120",
+      "name": "中建三局数字",
+      "avatar": "",
+      "verified": true,
+      "rating": 4.3,
+      "reviewCount": 33,
+      "publishedCount": 3,
+      "completionRate": 96
+    }
   }
 ]

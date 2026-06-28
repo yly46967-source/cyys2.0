@@ -455,6 +455,26 @@
     border-radius: var(--radius-sm);
 }
 
+/* 行业徽标（带图标，凸显制造业 / 国企等行业属性） */
+.task-card__industry {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 9px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #0D0C22;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.10), rgba(139, 92, 246, 0.12));
+    border: 1px solid rgba(59, 130, 246, 0.20);
+    border-radius: var(--radius-sm);
+}
+
+.task-card__industry svg {
+    width: 13px;
+    height: 13px;
+    color: var(--color-primary);
+}
+
 .task-card__tag--primary {
     color: var(--color-primary);
     background: var(--color-primary-light);
